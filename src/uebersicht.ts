@@ -78,7 +78,7 @@ export function uebersichtHtml(rezepte: Rezept[], opt: UebersichtOptionen = {}):
       t: r.title,
       c: r.cat ?? "Ohne Kategorie",
       f: dateiname(r),
-      s: [r.title, r.cat ?? "", ...(r.ing ?? []).filter((z) => !z.startsWith("##")).map((z) => splitZutat(z)[1])].join(" ").toLowerCase(),
+      s: [r.title, r.cat ?? "", ...(r.tags ?? []), ...(r.ing ?? []).filter((z) => !z.startsWith("##")).map((z) => splitZutat(z)[1])].join(" ").toLowerCase(),
     }))
     .sort((a, b) => a.t.localeCompare(b.t, "de"));
   const titel = o.titel ?? "Rezepte";

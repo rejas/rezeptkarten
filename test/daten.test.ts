@@ -59,3 +59,8 @@ test("Ordner: eine Datei mit einer Liste statt einem Rezept wird abgelehnt", () 
 test("Standardpfad ist ein vorhandener Ordner", () => {
   assert.ok(existsSync(standardPfad()));
 });
+
+test("Tags: Liste von Texten ist gültig, anderes wird gemeldet", () => {
+  assert.deepEqual(pruefeRezept({ title: "A", tags: ["Diabetiker-geeignet"] }, 1), []);
+  assert.match(pruefeRezept({ title: "A", tags: "Diabetiker-geeignet" }, 1).join(), /"tags" muss eine Liste/);
+});

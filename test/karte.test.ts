@@ -45,3 +45,9 @@ test("Karten-CSS ist in Seite und Blatt geteilt", () => {
   assert.doesNotMatch(KARTE_BLATT, /@page|body\{width/);
   assert.ok(KARTE_CSS.includes(KARTE_SEITE) && KARTE_CSS.includes(KARTE_BLATT));
 });
+
+test("Tags erscheinen als Marke in der Kopfzeile, ohne Tags keine Marke", () => {
+  assert.match(renderKarte({ title: "T", cat: "Kekse", tags: ["Diabetiker-geeignet"] }), /<span class="tag">Diabetiker-geeignet<\/span>/);
+  assert.doesNotMatch(renderKarte({ title: "T", cat: "Kekse" }), /class="tag"/);
+  assert.match(KARTE_BLATT, /\.tag\{/);
+});

@@ -2,11 +2,12 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { filtere, type Eintrag } from "../src/suche.ts";
 
-const e = (slug: string, title: string, cat: string, zutaten: string[]): Eintrag => ({ slug, title, cat, zutaten });
+const e = (slug: string, title: string, cat: string, zutaten: string[], tags: string[] = []): Eintrag => ({ slug, title, cat, zutaten, tags });
 const alle = [
   e("a", "Nussecken", "Gebäck", ["Mandeln", "Butter"]),
   e("b", "Tiramisu", "Dessert", ["Mascarpone"]),
   e("c", "Brot", "Brot", ["Mehl"]),
+  e("d", "Makronen", "Kekse", ["Eiweiß"], ["Diabetiker-geeignet"]),
 ];
 
 test("Suche findet Titel, Kategorie und Zutaten ohne Rücksicht auf Groß-/Kleinschreibung", () => {
@@ -16,11 +17,15 @@ test("Suche findet Titel, Kategorie und Zutaten ohne Rücksicht auf Groß-/Klein
 });
 
 test("Leere Suche behält alles, Kategorie schränkt ein", () => {
-  assert.equal(filtere(alle, "", null).length, 3);
-  assert.equal(filtere(alle, "   ", null).length, 3);
+  assert.equal(filtere(alle, "", null).length, 4);
+  assert.equal(filtere(alle, "   ", null).length, 4);
   assert.deepEqual(filtere(alle, "", "Dessert").map((x) => x.slug), ["b"]);
 });
 
 test("Keine Treffer ergibt eine leere Liste", () => {
   assert.deepEqual(filtere(alle, "zzz", null), []);
+});
+
+test("Suche findet auch Tags", () => {
+  assert.deepEqual(filtere(alle, "diabetiker", null).map((x) => x.slug), ["d"]);
 });

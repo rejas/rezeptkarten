@@ -27,7 +27,14 @@ export function Karte({ rezept: r }: { rezept: Rezept }) {
     <div className="page">
       <div className="hd">
         <div className="hl">
-          <div className="eb">{r.cat ?? "Rezept"}</div>
+          <div className="eb">
+            {r.cat ?? "Rezept"}
+            {(r.tags ?? []).map((x, i) => (
+              <span className="tag" key={i}>
+                {x}
+              </span>
+            ))}
+          </div>
           <div>
             <h1 style={{ fontSize: titelGroesse }}>{t}</h1>
             {r.sub ? <p className="sub">{r.sub}</p> : null}

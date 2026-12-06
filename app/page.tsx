@@ -8,6 +8,7 @@ export default function Uebersichtsseite() {
     slug,
     title: r.title,
     cat: r.cat ?? "Ohne Kategorie",
+    tags: r.tags ?? [],
     zutaten: (r.ing ?? []).filter((z) => !z.startsWith("##")).map((z) => splitZutat(z)[1]),
   }));
   return <Uebersicht eintraege={eintraege} />;

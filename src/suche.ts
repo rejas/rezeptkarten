@@ -6,14 +6,15 @@ export interface Eintrag {
   title: string;
   cat: string;
   zutaten: string[];
+  tags: string[];
 }
 
-/** Filtert nach Suchtext (Titel, Kategorie, Zutat; ohne Groß-/Kleinschreibung) und Kategorie (null = alle). */
+/** Filtert nach Suchtext (Titel, Kategorie, Tag, Zutat; ohne Groß-/Kleinschreibung) und Kategorie (null = alle). */
 export function filtere(eintraege: Eintrag[], suche: string, kategorie: string | null): Eintrag[] {
   const q = suche.trim().toLowerCase();
   return eintraege.filter(
     (e) =>
       (kategorie === null || e.cat === kategorie) &&
-      (q === "" || [e.title, e.cat, ...e.zutaten].some((t) => t.toLowerCase().includes(q))),
+      (q === "" || [e.title, e.cat, ...e.tags, ...e.zutaten].some((t) => t.toLowerCase().includes(q))),
   );
 }

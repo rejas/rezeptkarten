@@ -34,6 +34,7 @@ const faelle: [string, Rezept][] = [
     "Sonderzeichen, Gruppen, Notizen ohne Zutaten-Spalte",
     { title: "A & <b>B</b> \"C\" 'D'", steps: ["##Teil", "Eins|Text", "Nur Text"], notes: ["Merke: <i>x</i>"] },
   ],
+  ["Tags in der Kopfzeile", { title: "T", cat: "Kekse", tags: ["Diabetiker-geeignet", "Vegan"], ing: ["1|x"] }],
   [
     "Bild, Zutaten mit Gruppe, Meta, Nährwerte",
     {

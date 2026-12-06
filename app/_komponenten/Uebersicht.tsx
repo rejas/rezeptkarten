@@ -17,6 +17,7 @@ const CSS = `
 .ue .kachel:hover{border-left-color:#B4531C}
 .ue .kachel h2{margin:0 0 4px;font-family:'Bitter',Georgia,serif;font-size:19px}
 .ue .kachel span{font-size:13px;color:#B4531C;font-weight:600;letter-spacing:.5px;text-transform:uppercase}
+.ue .kachel em{display:inline-block;margin:4px 6px 0 0;padding:1px 8px;border:1px solid #B4531C;border-radius:999px;font-size:12px;font-style:normal;color:#B4531C}
 .ue .leer{color:#5A3A22}
 `;
 
@@ -69,6 +70,9 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
               <a className="kachel" key={e.slug} href={`/rezept/${e.slug}/`}>
                 <span>{e.cat}</span>
                 <h2>{e.title}</h2>
+                {e.tags.map((t) => (
+                  <em key={t}>{t}</em>
+                ))}
               </a>
             ))}
           </div>

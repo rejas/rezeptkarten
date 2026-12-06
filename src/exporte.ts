@@ -73,7 +73,8 @@ function cookZutat(zeile: string): string {
 
 export function zuCooklang(r: Rezept): string {
   const meta: Record<string, string> = { title: r.title };
-  if (r.cat) meta.tags = r.cat;
+  const tags = [...(r.cat ? [r.cat] : []), ...(r.tags ?? [])];
+  if (tags.length) meta.tags = tags.join(", ");
   if (r.sub) meta.description = r.sub;
   if (r.src) meta.source = r.src;
   for (const [gross, klein] of r.meta ?? []) {
@@ -124,6 +125,8 @@ export function zuSchemaOrg(r: Rezept): Json {
   if (r.sub) d.description = r.sub;
   if (r.cat) d.recipeCategory = r.cat;
   if (r.src) d.citation = r.src;
+  if (r.tags?.length) d.keywords = r.tags.join(", ");
+  if (r.tags?.includes("Diabetiker-geeignet")) d.suitableForDiet = "https://schema.org/DiabeticDiet";
   if (r.bild && !r.bild.startsWith("data:")) d.image = r.bild;
   for (const [gross, klein] of r.meta ?? []) {
     const k = klein.toLowerCase();

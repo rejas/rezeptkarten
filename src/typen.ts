@@ -7,6 +7,8 @@ export interface Rezept {
   /** Kategorie, steht in der Kopfzeile der Karte und gruppiert die Übersicht. */
   cat?: string;
   sub?: string;
+  /** Marken wie "Diabetiker-geeignet"; stehen auf der Karte und in Suche und Exporten. */
+  tags?: string[];
   /** Quelle, steht in der Fußzeile. */
   src?: string;
   foot?: string;

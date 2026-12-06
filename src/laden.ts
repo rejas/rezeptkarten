@@ -11,7 +11,7 @@ const ist = {
 };
 
 const TEXTFELDER = ["title", "cat", "sub", "src", "foot", "bild", "fname", "nutper"] as const;
-const LISTENFELDER = ["ing", "steps", "notes"] as const;
+const LISTENFELDER = ["ing", "steps", "notes", "tags"] as const;
 const PAARFELDER = ["meta", "nut"] as const;
 const BEKANNT = new Set<string>([...TEXTFELDER, ...LISTENFELDER, ...PAARFELDER]);
 
