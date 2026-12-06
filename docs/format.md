@@ -1,6 +1,6 @@
 # Rezeptformat (JSON)
 
-Eine Datei enthält eine Liste von Rezepten (oder ein einzelnes Rezept). Der Typ steht in `src/typen.ts`. Unbekannte Felder (z. B. Tippfehler) und falsche Typen werden beim Laden gemeldet.
+Im Ordner `daten/rezepte/` liegt ein Rezept (JSON-Objekt) pro Datei, der Dateiname ist der Slug. Die Befehle nehmen auch eine einzelne Datei mit einer Liste von Rezepten. Der Typ steht in `src/typen.ts`. Unbekannte Felder (z. B. Tippfehler) und falsche Typen werden beim Laden gemeldet.
 
 | Feld | Pflicht | Bedeutung |
 |---|---|---|
