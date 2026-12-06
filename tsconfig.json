@@ -6,10 +6,11 @@
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "noEmit": true,
+    "jsx": "react-jsx",
     "allowImportingTsExtensions": true,
     "skipLibCheck": true,
     "types": ["node"],
     "lib": ["ES2023", "DOM"]
   },
-  "include": ["src", "test"]
+  "include": ["src", "test", "app"]
 }
