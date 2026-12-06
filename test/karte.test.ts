@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { dateiname, karteHtml, renderKarte, safe } from "../src/karte.ts";
+import { KARTE_BLATT, KARTE_CSS, KARTE_SEITE, dateiname, karteHtml, renderKarte, safe } from "../src/karte.ts";
 import { uebersichtHtml } from "../src/uebersicht.ts";
 import type { Rezept } from "../src/typen.ts";
 
@@ -36,4 +36,12 @@ test("Übersicht enthält alle Titel und Pfade", () => {
   assert.match(h, /Beispiel: Apfelkuchen/);
   assert.match(h, /Zweites/);
   assert.match(h, /"cooklang":"cooklang\/"/);
+});
+
+test("Karten-CSS ist in Seite und Blatt geteilt", () => {
+  assert.match(KARTE_SEITE, /@page/);
+  assert.match(KARTE_SEITE, /body\{width:794px/);
+  assert.match(KARTE_BLATT, /\.page\{/);
+  assert.doesNotMatch(KARTE_BLATT, /@page|body\{width/);
+  assert.ok(KARTE_CSS.includes(KARTE_SEITE) && KARTE_CSS.includes(KARTE_BLATT));
 });

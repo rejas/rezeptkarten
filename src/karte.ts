@@ -4,11 +4,16 @@
  */
 import type { Rezept } from "./typen.ts";
 
-export const KARTE_CSS = `
+/** Seitenregeln für PDF und Einzelseite: Papiergröße und fester Seitenkörper. */
+export const KARTE_SEITE = `
 @page { size: 794px 1123px; margin: 0 }
-*{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{width:794px;height:1123px;background:#FBF6EE;color:#2B1B10;font-family:'Fira Sans','Inter',sans-serif}
+`;
+
+/** Regeln der Karte selbst (ab .page). Ohne feste Körpergröße, auch im Browser verwendbar. */
+export const KARTE_BLATT = `
+*{box-sizing:border-box}
 .page{width:794px;height:1123px;display:flex;flex-direction:column;overflow:hidden}
 .hd{display:flex;height:236px;background:#5A3A22;color:#FBF6EE;flex:none}
 .hl{flex:1;padding:34px 24px 28px 48px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
@@ -47,6 +52,8 @@ h2{margin:0 0 10px;font-family:'Bitter','DejaVu Serif',serif;font-size:24px;colo
 .nut .c span{font-size:12.5px;font-weight:600;color:#5C4636}
 .ft{padding:12px 48px 22px;display:flex;justify-content:space-between;gap:20px;font-size:12.5px;line-height:1.35;color:#5C4636;flex:none}
 `;
+
+export const KARTE_CSS = KARTE_SEITE + KARTE_BLATT;
 
 /** Passt die Schriftgröße des Inhalts so an, dass er genau auf die Seite passt (50 % bis 130 %). */
 export const FIT_JS = `(function(){var b=document.querySelector('.body'),c=document.querySelector('.bc');if(!b||!c)return;
