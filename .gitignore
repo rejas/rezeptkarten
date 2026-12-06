@@ -7,3 +7,6 @@ originals/
 node_modules/
 .vorlage-build/
 .DS_Store
+.next/
+out/
+next-env.d.ts
