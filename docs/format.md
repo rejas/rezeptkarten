@@ -7,6 +7,7 @@ Im Ordner `daten/rezepte/` liegt ein Rezept (JSON-Objekt) pro Datei, der Dateina
 | `title` | ja | Titel |
 | `cat` | nein | Kategorie (Kopfzeile der Karte) |
 | `sub` | nein | Untertitel / Beschreibung |
+| `tags` | nein | Liste von Marken, z. B. `["Diabetiker-geeignet"]`. Stehen als Marke in der Kopfzeile der Karte und werden gesucht. |
 | `src` | nein | Quelle (Fußzeile) |
 | `foot` | nein | Text links in der Fußzeile |
 | `bild` | nein | Bild im Kopfbereich: Dateipfad, URL oder `data:`-URL |
@@ -36,6 +37,7 @@ Im Ordner `daten/rezepte/` liegt ein Rezept (JSON-Objekt) pro Datei, der Dateina
 | `title` | `>> title:` | `name` |
 | `cat` | `>> tags:` | `recipeCategory` |
 | `sub` | `>> description:` | `description` |
+| `tags` | `>> tags:` (nach der Kategorie) | `keywords`; `"Diabetiker-geeignet"` setzt zusätzlich `suitableForDiet: DiabeticDiet` |
 | `src` | `>> source:` | `citation` |
 | `meta` Portionen, Personen, Stück(e), Ergibt | `>> servings:` | `recipeYield` |
 | `meta` Zubereitung, Vorbereiten | `>> zubereitung:` usw. | `prepTime` (ISO, z. B. `PT30M`) |
