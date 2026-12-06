@@ -1,0 +1,25 @@
+{
+  "name": "rezeptkarten",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Strukturierte Rezepte als Karten-PDF, Übersichtsseite, Cooklang und schema.org/Recipe ausgeben",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "einrichten": "playwright install chromium",
+    "bauen": "tsx src/cli.ts bauen",
+    "pdf": "tsx src/cli.ts pdf",
+    "cooklang": "tsx src/cli.ts cooklang",
+    "schema": "tsx src/cli.ts schema",
+    "uebersicht": "tsx src/cli.ts uebersicht",
+    "vorlage": "node scripts/bauen-vorlage.mjs",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typen": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "playwright": "^1.63.0",
+    "tsx": "^4.23.12",
+    "typescript": "~6.0.3"
+  }
+}

@@ -1,0 +1,9 @@
+# Eigene Rezepte enthalten oft fremde Texte (Zeitschriften, Blogs) und gehören nicht in ein öffentliches Repo.
+daten/*
+!daten/beispiel.json
+ausgabe/
+originals/
+*.pdf
+node_modules/
+.vorlage-build/
+.DS_Store

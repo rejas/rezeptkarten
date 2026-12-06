@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Rezeptkarte – Vorlage</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Fira+Sans:wght@400;600;700;800&display=swap">
+<style id="css"></style>
+<style>
+#tb{position:sticky;top:0;z-index:10;background:#2B1B10;color:#FBF6EE;padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:14px 'Fira Sans',system-ui,sans-serif}
+#tb button,#tb label.btn,#tb select{background:#B4531C;color:#fff;border:0;border-radius:6px;padding:7px 12px;font:inherit;cursor:pointer}
+#tb select{background:#5A3A22;max-width:260px}
+#tb input[type=file]{display:none}
+#tb .sp{flex:1}
+#warn{display:none;color:#F2B880;font-weight:700}
+#ed{display:none;width:100%;height:260px;font:13px/1.4 ui-monospace,Menlo,monospace;padding:10px;border:0;border-bottom:3px solid #B4531C}
+#wrap{display:flex;justify-content:center;padding:24px 0}
+@media print{@page{size:794px 1123px;margin:0}#tb,#ed{display:none!important}#wrap{padding:0;display:block}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div id="tb">
+  <strong>Rezeptkarte</strong>
+  <select id="sel" title="Rezept wählen"></select>
+  <label class="btn">Rezepte laden (.json)<input type="file" id="fjson" accept=".json,application/json"></label>
+  <label class="btn">Bild einfügen<input type="file" id="fimg" accept="image/*"></label>
+  <button id="bimg0">Bild entfernen</button>
+  <button id="bed">Text bearbeiten</button>
+  <span id="warn">Text zu lang für eine Seite</span>
+  <span class="sp"></span>
+  <button id="bsave">Rezepte speichern (.json)</button>
+  <button id="bprint">Drucken / als PDF sichern</button>
+</div>
+<textarea id="ed" spellcheck="false"></textarea>
+<div id="wrap"><div id="karte"></div></div>
+<script id="daten" type="application/json">[
+ {
+  "title": "Beispiel: Apfelkuchen",
+  "cat": "Kuchen & Torten",
+  "sub": "Kurzbeschreibung oder Herkunft (optional)",
+  "src": "Quelle, z. B. Oma Erna",
+  "meta": [["8", "Stücke"], ["30 Min.", "Zubereitung"], ["45 Min.", "Backzeit"], ["180 °C", "Ober-/Unterhitze"]],
+  "ing": ["##Teig", "250 g|Mehl", "125 g|Butter, kalt", "1|Ei", "##Belag", "4|Äpfel", "|Zimt und Zucker"],
+  "steps": [
+   "Teig kneten.|Mehl, Butter und Ei rasch verkneten und 30 Minuten kühlen.",
+   "Belegen.|Äpfel in Spalten schneiden und auf dem Teig verteilen.",
+   "Backen.|Bei 180 °C etwa 45 Minuten backen."
+  ],
+  "notes": ["Tipp: Mit Vanilleeis servieren."],
+  "nut": [["320", "kcal"], ["14 g", "Fett"], ["42 g", "Kohlenhydrate"], ["5 g", "Eiweiß"]],
+  "nutper": "pro Stück"
+ }
+]
+</script>
+<script>
+(() => {
+const KARTE_CSS = `
+@page { size: 794px 1123px; margin: 0 }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{width:794px;height:1123px;background:#FBF6EE;color:#2B1B10;font-family:'Fira Sans','Inter',sans-serif}
+.page{width:794px;height:1123px;display:flex;flex-direction:column;overflow:hidden}
+.hd{display:flex;height:236px;background:#5A3A22;color:#FBF6EE;flex:none}
+.hl{flex:1;padding:34px 24px 28px 48px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.eb{font-size:13px;font-weight:700;letter-spacing:2px;color:#F2B880;text-transform:uppercase}
+h1{margin:0;font-family:'Bitter','DejaVu Serif',serif;font-weight:800;line-height:1.08;text-wrap:balance}
+.sub{margin:12px 0 0;font-size:16px;line-height:1.4;color:#F3E6D5}
+.hr{width:268px;background:#E9B77E;position:relative;flex:none}
+.hr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hr .cat{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-family:'Bitter','DejaVu Serif',serif;font-weight:800;font-size:17px;color:#5A3A22;letter-spacing:1px;text-transform:uppercase}
+.meta{display:flex;background:#fff;border-bottom:2px solid #E3D3BE;flex:none}
+.meta div{flex:1;padding:13px 6px;text-align:center;border-right:1px solid #E3D3BE}
+.meta div:last-child{border-right:0}
+.meta b{display:block;font-family:'Bitter','DejaVu Serif',serif;font-weight:800;font-size:22px;color:#B4531C;line-height:1.15}
+.meta span{font-size:13px;font-weight:600;color:#5C4636}
+.body{flex:1;min-height:0;overflow:hidden;padding:26px 48px 0}
+.cols{display:flex;gap:34px;align-items:flex-start}
+.left{width:262px;flex:none}
+.right{flex:1;min-width:0}
+h2{margin:0 0 10px;font-family:'Bitter','DejaVu Serif',serif;font-size:24px;color:#5A3A22;font-weight:700}
+.ing{border-top:2px solid #5A3A22}
+.ing .r{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #D9C7AE;font-size:15px;line-height:1.3}
+.ing .r b{white-space:nowrap;text-align:right;flex:none;max-width:48%;white-space:normal}
+.ing .g{padding:10px 0 4px;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#B4531C;border-bottom:1px solid #D9C7AE}
+.steps{display:flex;flex-direction:column;gap:12px}
+.st{display:flex;gap:13px;align-items:flex-start}
+.n{flex:none;width:30px;height:30px;border-radius:50%;background:#B4531C;color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center}
+.st p{margin:3px 0 0;font-size:15.5px;line-height:1.42}
+.note{margin-top:16px;padding:12px 15px;background:#F6E7D2;font-size:14px;line-height:1.42;color:#3E2A1A}
+.nut{margin:14px 48px 0;border:2px solid #5A3A22;display:flex;flex:none}
+.nut .l{flex:none;width:130px;padding:10px 14px;background:#5A3A22;color:#FBF6EE;font-family:'Bitter','DejaVu Serif',serif;font-weight:800;font-size:17px;display:flex;flex-direction:column;justify-content:center}
+.nut .l small{font-family:'Fira Sans',sans-serif;font-weight:400;font-size:12px;color:#F3E6D5}
+.nut .c{flex:1;padding:9px 6px;text-align:center;border-right:1px solid #D9C7AE}
+.nut .c:last-child{border-right:0}
+.nut .c b{display:block;font-family:'Bitter','DejaVu Serif',serif;font-weight:800;font-size:20px}
+.nut .c span{font-size:12.5px;font-weight:600;color:#5C4636}
+.ft{padding:12px 48px 22px;display:flex;justify-content:space-between;gap:20px;font-size:12.5px;line-height:1.35;color:#5C4636;flex:none}
+`;
+/** Passt die Schriftgröße des Inhalts so an, dass er genau auf die Seite passt (50 % bis 130 %). */
+const FIT_JS = `(function(){var b=document.querySelector('.body'),c=document.querySelector('.bc');if(!b||!c)return;
+var avail=function(){return b.clientHeight-34},h=function(){return c.getBoundingClientRect().height};
+var z=1;c.style.zoom=z;
+while(h()<avail()-70&&z<1.3){z+=0.02;c.style.zoom=z}
+while(h()>avail()&&z>0.5){z-=0.02;c.style.zoom=z}
+document.documentElement.setAttribute('data-fit',z.toFixed(2)+':'+(h()>avail()+1?'OVER':'ok'))})()`;
+function esc(s) {
+    return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+}
+/** Dateiname ohne Sonderzeichen (Buchstaben, Ziffern, Leerzeichen, . _ -). */
+function safe(name) {
+    return name.replace(/[^\p{L}\p{N}_\s.\-]/gu, "").replace(/\s+/g, " ").trim();
+}
+/** Dateiname (ohne Endung) für die Ausgabe eines Rezepts. */
+function dateiname(r) {
+    return r.fname ?? safe(r.title);
+}
+function hash(s) {
+    let h = 2166136261;
+    for (let i = 0; i < s.length; i++) {
+        h ^= s.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+}
+/** Dekorative Illustration (Kekse), abhängig vom Titel. Wird nur ohne `bild` verwendet. */
+function blob(title) {
+    const h = hash(title);
+    const cols = ["#C98B4E", "#D69A5C", "#B4531C"];
+    const sp = [
+        [70 + ((h >>> 3) % 50), 90 + ((h >>> 7) % 40), 54 + ((h >>> 11) % 18)],
+        [170 + ((h >>> 13) % 40), 60 + ((h >>> 17) % 40), 40 + ((h >>> 19) % 16)],
+        [150 + ((h >>> 23) % 50), 160 + ((h >>> 29) % 30), 34 + ((h >>> 31) % 14)],
+    ];
+    let o = "";
+    sp.forEach(([x, y, r], k) => {
+        o += `<circle cx="${x}" cy="${y}" r="${r}" fill="${cols[(h >>> (k * 5)) % 3]}"/>`;
+        o += `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#A86A33" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`;
+        for (let j = 0; j < 4; j++) {
+            const dx = ((h >>> (k * 7 + j * 3)) % 21) - 10;
+            const dy = ((h >>> (k * 5 + j * 4 + 1)) % 21) - 10;
+            o += `<circle cx="${x + Math.floor((dx * r) / 14)}" cy="${y + Math.floor((dy * r) / 14)}" r="4" fill="#7A4A25"/>`;
+        }
+    });
+    return `<svg width="268" height="236" viewBox="0 0 268 236" aria-hidden="true" style="position:absolute;left:0;top:0">${o}</svg>`;
+}
+const GRUPPE = 'style="font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#B4531C;margin-top:4px"';
+/** Das Seitenelement (<div class="page">) einer Karte. */
+function renderKarte(r) {
+    const t = r.title;
+    const n = t.length;
+    const ts = n <= 20 ? 46 : n <= 30 ? 40 : n <= 44 ? 34 : 29;
+    const ing = r.ing ?? [];
+    const notes = (r.notes ?? []).map((x) => `<div class="note">${esc(x)}</div>`).join("");
+    let h = `<div class="page"><div class="hd"><div class="hl"><div class="eb">${esc(r.cat ?? "Rezept")}</div><div>`;
+    h += `<h1 style="font-size:${ts}px">${esc(t)}</h1>${r.sub ? `<p class="sub">${esc(r.sub)}</p>` : ""}</div></div>`;
+    h += `<div class="hr">${r.bild ? `<img src="${esc(r.bild)}" alt="">` : blob(t)}</div></div>`;
+    if (r.meta?.length) {
+        h += '<div class="meta">' + r.meta.map(([a, b]) => `<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("") + "</div>";
+    }
+    h += '<div class="body"><div class="bc"><div class="cols">';
+    if (ing.length) {
+        h += '<div class="left"><h2>Zutaten</h2><div class="ing">';
+        for (const it of ing) {
+            if (it.startsWith("##")) {
+                h += `<div class="g">${esc(it.slice(2).trim())}</div>`;
+            }
+            else if (it.includes("|")) {
+                const i = it.indexOf("|");
+                const menge = it.slice(0, i).trim();
+                const name = it.slice(i + 1).trim();
+                h += menge ? `<div class="r"><span>${esc(name)}</span><b>${esc(menge)}</b></div>` : `<div class="r"><span>${esc(name)}</span></div>`;
+            }
+            else {
+                h += `<div class="r"><span>${esc(it.trim())}</span></div>`;
+            }
+        }
+        h += "</div>" + notes + "</div>";
+    }
+    h += '<div class="right"><h2>Zubereitung</h2><div class="steps">';
+    let k = 0;
+    for (const s of r.steps ?? []) {
+        if (s.startsWith("##")) {
+            h += `<div ${GRUPPE}>${esc(s.slice(2).trim())}</div>`;
+            continue;
+        }
+        k++;
+        let txt;
+        if (s.includes("|")) {
+            const i = s.indexOf("|");
+            txt = `<b>${esc(s.slice(0, i).trim())}</b> ${esc(s.slice(i + 1).trim())}`;
+        }
+        else {
+            txt = esc(s);
+        }
+        h += `<div class="st"><div class="n">${k}</div><p>${txt}</p></div>`;
+    }
+    h += "</div>" + (ing.length ? "" : notes) + "</div></div></div></div>";
+    if (r.nut?.length) {
+        h += `<div class="nut"><div class="l">Nährwerte<small>${esc(r.nutper ?? "pro Portion")}</small></div>`;
+        h += r.nut.map(([a, b]) => `<div class="c"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("") + "</div>";
+    }
+    h += `<div class="ft"><span>${esc(r.foot ?? "")}</span><span style="text-align:right">${esc(r.src ?? "")}</span></div></div>`;
+    return h;
+}
+const SCHRIFTEN_LINK = "https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Fira+Sans:wght@400;600;700;800&display=swap";
+/** Vollständige HTML-Seite einer Karte (für PDF und Vorschau). */
+function karteHtml(r, opts = {}) {
+    const link = opts.webfonts ? `<link rel="stylesheet" href="${SCHRIFTEN_LINK}">` : "";
+    return (`<!doctype html><html lang="de"><head><meta charset="utf-8"><title>${esc(r.title)}</title>${link}` +
+        `<style>${KARTE_CSS}</style></head><body>${renderKarte(r)}<script>${FIT_JS}<\/script></body></html>`);
+}
+
+/**
+ * Browser-Teil der HTML-Vorlage (vorlage/Rezeptkarte-Vorlage.html).
+ * Wird von scripts/bauen-vorlage.mjs mit karte.ts zu einer einzigen HTML-Datei zusammengesetzt.
+ */
+
+const $ = (id) => document.getElementById(id);
+let liste = JSON.parse($("daten").textContent ?? "[]");
+let cur = 0;
+$("css").textContent =
+    KARTE_CSS +
+        `
+html,body{background:#d9d4cc}
+body{width:auto;height:auto}
+.page{box-shadow:0 4px 24px rgba(0,0,0,.25)}
+@media print{html,body{background:none}.page{box-shadow:none}}`;
+function passend() {
+    (0, eval)(FIT_JS);
+    const fit = document.documentElement.getAttribute("data-fit") ?? "";
+    const aktuell = liste[cur];
+    document.title = (aktuell?.title ?? "Rezept") + (fit.endsWith("OVER") ? " – ACHTUNG: Text zu lang" : "");
+    $("warn").style.display = fit.endsWith("OVER") ? "inline" : "none";
+}
+function neuZeichnen() {
+    const r = liste[cur];
+    if (!r)
+        return;
+    $("karte").innerHTML = renderKarte(r);
+    void document.fonts.ready.then(passend);
+}
+function zeigen() {
+    const r = liste[cur];
+    if (!r)
+        return;
+    $("ed").value = JSON.stringify(r, null, 1);
+    $("sel").innerHTML = liste.map((x, i) => `<option value="${i}">${esc(x.title)}</option>`).join("");
+    $("sel").value = String(cur);
+    neuZeichnen();
+}
+function lesen(file, als) {
+    return new Promise((ok) => {
+        const rd = new FileReader();
+        rd.onload = () => ok(String(rd.result));
+        if (als === "text")
+            rd.readAsText(file);
+        else
+            rd.readAsDataURL(file);
+    });
+}
+$("sel").onchange = (e) => {
+    cur = Number(e.target.value);
+    zeigen();
+};
+$("bprint").onclick = () => window.print();
+$("bed").onclick = () => {
+    const e = $("ed");
+    e.style.display = e.style.display === "block" ? "none" : "block";
+};
+$("ed").oninput = (e) => {
+    const t = e.target;
+    try {
+        liste[cur] = JSON.parse(t.value);
+        t.style.background = "";
+        neuZeichnen();
+    }
+    catch {
+        t.style.background = "#fde";
+    }
+};
+$("fimg").onchange = async (e) => {
+    const input = e.target;
+    const f = input.files?.[0];
+    const r = liste[cur];
+    if (!f || !r)
+        return;
+    r.bild = await lesen(f, "url");
+    input.value = "";
+    zeigen();
+};
+$("bimg0").onclick = () => {
+    const r = liste[cur];
+    if (r)
+        delete r.bild;
+    zeigen();
+};
+$("fjson").onchange = async (e) => {
+    const input = e.target;
+    const f = input.files?.[0];
+    if (!f)
+        return;
+    try {
+        const d = JSON.parse(await lesen(f, "text"));
+        const l = (Array.isArray(d) ? d : [d]);
+        if (!l.length || l.some((r) => typeof r?.title !== "string"))
+            throw new Error("kein Rezept");
+        liste = l;
+        cur = 0;
+        zeigen();
+    }
+    catch {
+        alert("Die Datei ist kein gültiges Rezept-JSON.");
+    }
+    input.value = "";
+};
+$("bsave").onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(liste, null, 1)], { type: "application/json" }));
+    a.download = "rezepte.json";
+    a.click();
+};
+zeigen();
+
+})();
+</script>
+</body></html>

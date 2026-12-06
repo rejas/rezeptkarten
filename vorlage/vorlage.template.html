@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Rezeptkarte – Vorlage</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Fira+Sans:wght@400;600;700;800&display=swap">
+<style id="css"></style>
+<style>
+#tb{position:sticky;top:0;z-index:10;background:#2B1B10;color:#FBF6EE;padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:14px 'Fira Sans',system-ui,sans-serif}
+#tb button,#tb label.btn,#tb select{background:#B4531C;color:#fff;border:0;border-radius:6px;padding:7px 12px;font:inherit;cursor:pointer}
+#tb select{background:#5A3A22;max-width:260px}
+#tb input[type=file]{display:none}
+#tb .sp{flex:1}
+#warn{display:none;color:#F2B880;font-weight:700}
+#ed{display:none;width:100%;height:260px;font:13px/1.4 ui-monospace,Menlo,monospace;padding:10px;border:0;border-bottom:3px solid #B4531C}
+#wrap{display:flex;justify-content:center;padding:24px 0}
+@media print{@page{size:794px 1123px;margin:0}#tb,#ed{display:none!important}#wrap{padding:0;display:block}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div id="tb">
+  <strong>Rezeptkarte</strong>
+  <select id="sel" title="Rezept wählen"></select>
+  <label class="btn">Rezepte laden (.json)<input type="file" id="fjson" accept=".json,application/json"></label>
+  <label class="btn">Bild einfügen<input type="file" id="fimg" accept="image/*"></label>
+  <button id="bimg0">Bild entfernen</button>
+  <button id="bed">Text bearbeiten</button>
+  <span id="warn">Text zu lang für eine Seite</span>
+  <span class="sp"></span>
+  <button id="bsave">Rezepte speichern (.json)</button>
+  <button id="bprint">Drucken / als PDF sichern</button>
+</div>
+<textarea id="ed" spellcheck="false"></textarea>
+<div id="wrap"><div id="karte"></div></div>
+<script id="daten" type="application/json">{{DATEN}}</script>
+<script>
+{{SKRIPT}}
+</script>
+</body></html>
