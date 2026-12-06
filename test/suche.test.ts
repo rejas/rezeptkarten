@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { filtere, type Eintrag } from "../src/suche.ts";
+
+const e = (slug: string, title: string, cat: string, zutaten: string[]): Eintrag => ({ slug, title, cat, zutaten });
+const alle = [
+  e("a", "Nussecken", "Gebäck", ["Mandeln", "Butter"]),
+  e("b", "Tiramisu", "Dessert", ["Mascarpone"]),
+  e("c", "Brot", "Brot", ["Mehl"]),
+];
+
+test("Suche findet Titel, Kategorie und Zutaten ohne Rücksicht auf Groß-/Kleinschreibung", () => {
+  assert.deepEqual(filtere(alle, "MANDEL", null).map((x) => x.slug), ["a"]);
+  assert.deepEqual(filtere(alle, "dessert", null).map((x) => x.slug), ["b"]);
+  assert.deepEqual(filtere(alle, "brot", null).map((x) => x.slug), ["c"]);
+});
+
+test("Leere Suche behält alles, Kategorie schränkt ein", () => {
+  assert.equal(filtere(alle, "", null).length, 3);
+  assert.equal(filtere(alle, "   ", null).length, 3);
+  assert.deepEqual(filtere(alle, "", "Dessert").map((x) => x.slug), ["b"]);
+});
+
+test("Keine Treffer ergibt eine leere Liste", () => {
+  assert.deepEqual(filtere(alle, "zzz", null), []);
+});

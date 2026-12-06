@@ -5,7 +5,7 @@ import { KARTE_BLATT, KARTE_CSS, KARTE_SEITE, dateiname, karteHtml, renderKarte,
 import { uebersichtHtml } from "../src/uebersicht.ts";
 import type { Rezept } from "../src/typen.ts";
 
-const bsp = (JSON.parse(readFileSync("daten/beispiel.json", "utf-8")) as Rezept[])[0]!;
+const bsp = JSON.parse(readFileSync("daten/beispiel/apfelkuchen.json", "utf-8")) as Rezept;
 
 test("Karte enthält Titel, Zutaten und Schritte", () => {
   const h = renderKarte(bsp);

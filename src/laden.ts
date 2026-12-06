@@ -1,5 +1,6 @@
 /** Rezepte aus JSON laden und prüfen. */
-import { readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
 import type { Rezept } from "./typen.ts";
 
 const ist = {
@@ -34,7 +35,43 @@ export function pruefeAlle(daten: unknown): { rezepte: Rezept[]; fehler: string[
   return { rezepte: liste as Rezept[], fehler };
 }
 
+/** Ein geladenes Rezept samt Slug (Dateiname ohne .json). */
+export interface GeladenesRezept {
+  slug: string;
+  rezept: Rezept;
+}
+
+const DATEINAME = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.json$/;
+
+/** Lädt einen Ordner mit einer JSON-Datei pro Rezept, sortiert nach Dateiname. */
+export function ladeVerzeichnis(pfad: string): GeladenesRezept[] {
+  const dateien = readdirSync(pfad)
+    .filter((f) => f.endsWith(".json") && statSync(join(pfad, f)).isFile())
+    .sort();
+  if (!dateien.length) throw new Error(`${pfad}: keine .json-Dateien gefunden`);
+  return dateien.map((datei) => {
+    const m = DATEINAME.exec(datei);
+    if (!m) throw new Error(`${datei}: Dateiname nur mit a-z, 0-9 und "-" erlaubt (z. B. apfelkuchen.json)`);
+    let daten: unknown;
+    try {
+      daten = JSON.parse(readFileSync(join(pfad, datei), "utf-8"));
+    } catch (e) {
+      throw new Error(`${datei}: ${e instanceof Error ? e.message : e}`);
+    }
+    const fehler = pruefeRezept(daten, 1);
+    if (fehler.length) throw new Error(`${datei}: ${fehler.join("; ")}`);
+    return { slug: m[1]!, rezept: daten as Rezept };
+  });
+}
+
+/** Standard-Datenordner: daten/rezepte, sonst der Beispielordner daten/beispiel. */
+export function standardPfad(): string {
+  return existsSync("daten/rezepte") ? "daten/rezepte" : "daten/beispiel";
+}
+
+/** Lädt Rezepte aus einer JSON-Datei (Liste oder einzelnes Rezept) oder aus einem Ordner. */
 export function ladeRezepte(pfad: string): Rezept[] {
+  if (statSync(pfad).isDirectory()) return ladeVerzeichnis(pfad).map((x) => x.rezept);
   let daten: unknown;
   try {
     daten = JSON.parse(readFileSync(pfad, "utf-8"));

@@ -1,10 +1,10 @@
 /** Kommandozeile. Aufruf: pnpm build | pnpm pdf | pnpm overview ... (siehe README) */
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { zuCooklang, zuSchemaOrg } from "./exporte.ts";
 import { FIT_JS, dateiname, karteHtml } from "./karte.ts";
-import { ladeRezepte } from "./laden.ts";
+import { ladeRezepte, standardPfad } from "./laden.ts";
 import type { Rezept } from "./typen.ts";
 import { uebersichtHtml } from "./uebersicht.ts";
 
@@ -15,7 +15,7 @@ const HILFE = `Rezeptkarten
   pnpm cooklang [datei]     Cooklang-Dateien (.cook)
   pnpm schema [datei]       schema.org/Recipe als JSON
   pnpm overview [datei]   Nur die Übersichtsseite
-  Standard für [datei]: daten/rezepte.json, sonst daten/beispiel.json
+  [datei]: JSON-Datei oder Ordner mit einer Datei pro Rezept. Standard: daten/rezepte/, sonst daten/beispiel/
 
 Optionen
   -o, --ausgabe <ordner>    Zielordner (Standard: ausgabe)
@@ -87,7 +87,7 @@ export async function main(argv: string[]): Promise<void> {
     console.log(HILFE);
     process.exit(values.hilfe || !befehl ? 0 : 1);
   }
-  const datei = positionals[1] ?? (existsSync("daten/rezepte.json") ? "daten/rezepte.json" : "daten/beispiel.json");
+  const datei = positionals[1] ?? standardPfad();
   let rezepte = ladeRezepte(datei);
   if (values.nur) rezepte = rezepte.filter((r) => r.title.toLowerCase().includes(values.nur!.toLowerCase()));
   if (!rezepte.length) throw new Error("Keine passenden Rezepte gefunden.");

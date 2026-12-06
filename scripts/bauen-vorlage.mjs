@@ -21,7 +21,7 @@ const teile = ["karte.js", "vorlage/vorlage.js"].map((f) =>
     .replace(/^export\s*\{[^}]*\};?\s*$/gm, ""),
 );
 const skript = `(() => {\n${teile.join("\n")}\n})();`.replace(/<\/script/gi, "<\\/script");
-const daten = readFileSync(join(root, "daten", "beispiel.json"), "utf-8").replace(/</g, "\\u003c");
+const daten = ("[" + readFileSync(join(root, "daten", "beispiel", "apfelkuchen.json"), "utf-8").trim() + "]").replace(/</g, "\\u003c");
 
 const html = readFileSync(join(root, "vorlage", "vorlage.template.html"), "utf-8")
   .replace("{{DATEN}}", () => daten)

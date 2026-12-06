@@ -20,7 +20,7 @@ pnpm build           # alles erzeugen -> ausgabe/
 open ausgabe/index.html
 ```
 
-`pnpm build` liest `daten/rezepte.json` (sonst `daten/beispiel.json`) und schreibt:
+`pnpm build` liest `daten/rezepte/` (eine JSON-Datei pro Rezept; sonst `daten/beispiel/`) und schreibt:
 
 ```
 ausgabe/index.html     Übersichtsseite
@@ -41,7 +41,7 @@ Nützlich: `--nur Kuchen` (nur Rezepte, deren Titel das enthält), `-o ordner` (
 
 ## Daten
 
-Format: `docs/format.md`, Beispiel: `daten/beispiel.json`, Typ: `src/typen.ts`.
+Format: `docs/format.md`, Beispiel: `daten/beispiel/apfelkuchen.json`, Typ: `src/typen.ts`.
 Beim Laden werden die Daten geprüft. Fehler werden mit Rezepttitel und Feldname gemeldet.
 
 **Wichtig für GitHub:** `.gitignore` schließt alles in `daten/` außer dem Beispiel aus. Eine eigene Sammlung enthält meist Texte aus Zeitschriften und Blogs und sollte nicht veröffentlicht werden.

@@ -29,32 +29,77 @@
 </div>
 <textarea id="ed" spellcheck="false"></textarea>
 <div id="wrap"><div id="karte"></div></div>
-<script id="daten" type="application/json">[
- {
+<script id="daten" type="application/json">[{
   "title": "Beispiel: Apfelkuchen",
   "cat": "Kuchen & Torten",
   "sub": "Kurzbeschreibung oder Herkunft (optional)",
   "src": "Quelle, z. B. Oma Erna",
-  "meta": [["8", "Stücke"], ["30 Min.", "Zubereitung"], ["45 Min.", "Backzeit"], ["180 °C", "Ober-/Unterhitze"]],
-  "ing": ["##Teig", "250 g|Mehl", "125 g|Butter, kalt", "1|Ei", "##Belag", "4|Äpfel", "|Zimt und Zucker"],
-  "steps": [
-   "Teig kneten.|Mehl, Butter und Ei rasch verkneten und 30 Minuten kühlen.",
-   "Belegen.|Äpfel in Spalten schneiden und auf dem Teig verteilen.",
-   "Backen.|Bei 180 °C etwa 45 Minuten backen."
+  "meta": [
+    [
+      "8",
+      "Stücke"
+    ],
+    [
+      "30 Min.",
+      "Zubereitung"
+    ],
+    [
+      "45 Min.",
+      "Backzeit"
+    ],
+    [
+      "180 °C",
+      "Ober-/Unterhitze"
+    ]
   ],
-  "notes": ["Tipp: Mit Vanilleeis servieren."],
-  "nut": [["320", "kcal"], ["14 g", "Fett"], ["42 g", "Kohlenhydrate"], ["5 g", "Eiweiß"]],
+  "ing": [
+    "##Teig",
+    "250 g|Mehl",
+    "125 g|Butter, kalt",
+    "1|Ei",
+    "##Belag",
+    "4|Äpfel",
+    "|Zimt und Zucker"
+  ],
+  "steps": [
+    "Teig kneten.|Mehl, Butter und Ei rasch verkneten und 30 Minuten kühlen.",
+    "Belegen.|Äpfel in Spalten schneiden und auf dem Teig verteilen.",
+    "Backen.|Bei 180 °C etwa 45 Minuten backen."
+  ],
+  "notes": [
+    "Tipp: Mit Vanilleeis servieren."
+  ],
+  "nut": [
+    [
+      "320",
+      "kcal"
+    ],
+    [
+      "14 g",
+      "Fett"
+    ],
+    [
+      "42 g",
+      "Kohlenhydrate"
+    ],
+    [
+      "5 g",
+      "Eiweiß"
+    ]
+  ],
   "nutper": "pro Stück"
- }
-]
-</script>
+}]</script>
 <script>
 (() => {
-const KARTE_CSS = `
+/** Seitenregeln für PDF und Einzelseite: Papiergröße und fester Seitenkörper. */
+const KARTE_SEITE = `
 @page { size: 794px 1123px; margin: 0 }
-*{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{width:794px;height:1123px;background:#FBF6EE;color:#2B1B10;font-family:'Fira Sans','Inter',sans-serif}
+`;
+/** Regeln der Karte selbst (ab .page). Ohne feste Körpergröße, auch im Browser verwendbar. */
+const KARTE_BLATT = `
+*{box-sizing:border-box}
 .page{width:794px;height:1123px;display:flex;flex-direction:column;overflow:hidden}
 .hd{display:flex;height:236px;background:#5A3A22;color:#FBF6EE;flex:none}
 .hl{flex:1;padding:34px 24px 28px 48px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
@@ -93,6 +138,7 @@ h2{margin:0 0 10px;font-family:'Bitter','DejaVu Serif',serif;font-size:24px;colo
 .nut .c span{font-size:12.5px;font-weight:600;color:#5C4636}
 .ft{padding:12px 48px 22px;display:flex;justify-content:space-between;gap:20px;font-size:12.5px;line-height:1.35;color:#5C4636;flex:none}
 `;
+const KARTE_CSS = KARTE_SEITE + KARTE_BLATT;
 /** Passt die Schriftgröße des Inhalts so an, dass er genau auf die Seite passt (50 % bis 130 %). */
 const FIT_JS = `(function(){var b=document.querySelector('.body'),c=document.querySelector('.bc');if(!b||!c)return;
 var avail=function(){return b.clientHeight-34},h=function(){return c.getBoundingClientRect().height};

@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { splitMenge, splitZutat, zuCooklang, zuSchemaOrg } from "../src/exporte.ts";
 import type { Rezept } from "../src/typen.ts";
 
-const bsp = (JSON.parse(readFileSync("daten/beispiel.json", "utf-8")) as Rezept[])[0]!;
+const bsp = JSON.parse(readFileSync("daten/beispiel/apfelkuchen.json", "utf-8")) as Rezept;
 
 test("Mengen werden zerlegt", () => {
   assert.deepEqual(splitMenge("250 g"), ["250", "g"]);

@@ -1,0 +1,60 @@
+{
+  "title": "Beispiel: Apfelkuchen",
+  "cat": "Kuchen & Torten",
+  "sub": "Kurzbeschreibung oder Herkunft (optional)",
+  "src": "Quelle, z. B. Oma Erna",
+  "meta": [
+    [
+      "8",
+      "Stücke"
+    ],
+    [
+      "30 Min.",
+      "Zubereitung"
+    ],
+    [
+      "45 Min.",
+      "Backzeit"
+    ],
+    [
+      "180 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "##Teig",
+    "250 g|Mehl",
+    "125 g|Butter, kalt",
+    "1|Ei",
+    "##Belag",
+    "4|Äpfel",
+    "|Zimt und Zucker"
+  ],
+  "steps": [
+    "Teig kneten.|Mehl, Butter und Ei rasch verkneten und 30 Minuten kühlen.",
+    "Belegen.|Äpfel in Spalten schneiden und auf dem Teig verteilen.",
+    "Backen.|Bei 180 °C etwa 45 Minuten backen."
+  ],
+  "notes": [
+    "Tipp: Mit Vanilleeis servieren."
+  ],
+  "nut": [
+    [
+      "320",
+      "kcal"
+    ],
+    [
+      "14 g",
+      "Fett"
+    ],
+    [
+      "42 g",
+      "Kohlenhydrate"
+    ],
+    [
+      "5 g",
+      "Eiweiß"
+    ]
+  ],
+  "nutper": "pro Stück"
+}

@@ -1,6 +1,6 @@
 # Eigene Rezepte enthalten oft fremde Texte (Zeitschriften, Blogs) und gehören nicht in ein öffentliches Repo.
-daten/*
-!daten/beispiel.json
+daten/rezepte/
+daten/rezepte.json
 ausgabe/
 originals/
 *.pdf
