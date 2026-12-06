@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { dateiname } from "../src/karte.js";
-import { ladeRezepte, pruefeRezept } from "../src/laden.js";
+import { dateiname } from "../src/karte.ts";
+import { ladeRezepte, pruefeRezept } from "../src/laden.ts";
 
 test("Beispieldaten sind gültig", () => {
   assert.ok(ladeRezepte("daten/beispiel.json").length >= 1);

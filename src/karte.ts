@@ -2,7 +2,7 @@
  * Karten-Renderer: Rezept -> HTML im Rezeptkarten-Design (A4, 794 x 1123 px).
  * Läuft unverändert im Browser (HTML-Vorlage) und in Node (PDF, Vorschau).
  */
-import type { Rezept } from "./typen.js";
+import type { Rezept } from "./typen.ts";
 
 export const KARTE_CSS = `
 @page { size: 794px 1123px; margin: 0 }

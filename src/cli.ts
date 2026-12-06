@@ -1,20 +1,20 @@
-/** Kommandozeile. Aufruf: pnpm bauen | pnpm pdf | pnpm uebersicht ... (siehe README) */
+/** Kommandozeile. Aufruf: pnpm build | pnpm pdf | pnpm overview ... (siehe README) */
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { zuCooklang, zuSchemaOrg } from "./exporte.js";
-import { FIT_JS, dateiname, karteHtml } from "./karte.js";
-import { ladeRezepte } from "./laden.js";
-import type { Rezept } from "./typen.js";
-import { uebersichtHtml } from "./uebersicht.js";
+import { zuCooklang, zuSchemaOrg } from "./exporte.ts";
+import { FIT_JS, dateiname, karteHtml } from "./karte.ts";
+import { ladeRezepte } from "./laden.ts";
+import type { Rezept } from "./typen.ts";
+import { uebersichtHtml } from "./uebersicht.ts";
 
 const HILFE = `Rezeptkarten
 
-  pnpm bauen [datei]        Alles: PDF, Vorschau, Cooklang, schema.org und Übersicht (ausgabe/index.html)
+  pnpm build [datei]        Alles: PDF, Vorschau, Cooklang, schema.org und Übersicht (ausgabe/index.html)
   pnpm pdf [datei]          Karten als PDF (und Vorschaubilder)
   pnpm cooklang [datei]     Cooklang-Dateien (.cook)
   pnpm schema [datei]       schema.org/Recipe als JSON
-  pnpm uebersicht [datei]   Nur die Übersichtsseite
+  pnpm overview [datei]   Nur die Übersichtsseite
   Standard für [datei]: daten/rezepte.json, sonst daten/beispiel.json
 
 Optionen
@@ -41,7 +41,7 @@ async function karten(rezepte: Rezept[], aus: string, opt: { chrome?: string; of
   try {
     ({ chromium } = await import("playwright"));
   } catch {
-    throw new Error("Für PDF wird Playwright gebraucht: pnpm install && pnpm einrichten");
+    throw new Error("Für PDF wird Playwright gebraucht: pnpm install && pnpm browser:install");
   }
   const browser = await chromium.launch(opt.chrome ? { executablePath: opt.chrome } : {});
   try {

@@ -2,7 +2,7 @@
  * Exporte: Rezept -> Cooklang / schema.org-JSON-LD.
  * Es werden nur Angaben übernommen, die im Rezept stehen. Nichts wird geschätzt.
  */
-import type { Rezept } from "./typen.js";
+import type { Rezept } from "./typen.ts";
 
 const NUM = String.raw`\d+(?:[.,]\d+)?`;
 const BRUCH = String.raw`\d+/\d+`;

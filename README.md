@@ -15,12 +15,12 @@ Voraussetzung: Node 22 oder neuer und pnpm.
 
 ```bash
 pnpm install
-pnpm einrichten      # einmalig: lädt den Chromium-Browser für die PDFs
-pnpm bauen           # alles erzeugen -> ausgabe/
+pnpm browser:install      # einmalig: lädt den Chromium-Browser für die PDFs
+pnpm build           # alles erzeugen -> ausgabe/
 open ausgabe/index.html
 ```
 
-`pnpm bauen` liest `daten/rezepte.json` (sonst `daten/beispiel.json`) und schreibt:
+`pnpm build` liest `daten/rezepte.json` (sonst `daten/beispiel.json`) und schreibt:
 
 ```
 ausgabe/index.html     Übersichtsseite
@@ -30,14 +30,14 @@ ausgabe/cooklang/      .cook-Dateien
 ausgabe/schema/        schema.org-JSON
 ```
 
-Einzelne Schritte: `pnpm pdf`, `pnpm cooklang`, `pnpm schema`, `pnpm uebersicht`. Hilfe und Optionen: `pnpm bauen --hilfe`.
+Einzelne Schritte: `pnpm pdf`, `pnpm cooklang`, `pnpm schema`, `pnpm overview`. Hilfe und Optionen: `pnpm build --hilfe`.
 Nützlich: `--nur Kuchen` (nur Rezepte, deren Titel das enthält), `-o ordner` (Zielordner), `--offline` (keine Web-Schriften laden), `--chrome /Pfad` (vorhandenen Chrome statt Playwright-Chromium).
 
 **Schriften:** Die Karten nutzen Bitter und Fira Sans. Ohne `--offline` werden sie von Google Fonts geladen, mit `--offline` müssen sie installiert sein, sonst erscheinen Ersatzschriften.
 
 ## Ohne Installation: HTML-Vorlage
 
-`vorlage/Rezeptkarte-Vorlage.html` im Browser öffnen. Dort lassen sich Rezepte laden, Texte ändern, Fotos einfügen und die Karte als PDF drucken. Nach Änderungen an `src/` neu bauen: `pnpm vorlage`.
+`vorlage/Rezeptkarte-Vorlage.html` im Browser öffnen. Dort lassen sich Rezepte laden, Texte ändern, Fotos einfügen und die Karte als PDF drucken. Nach Änderungen an `src/` neu bauen: `pnpm template`.
 
 ## Daten
 
@@ -50,7 +50,7 @@ Beim Laden werden die Daten geprüft. Fehler werden mit Rezepttitel und Feldname
 
 ```bash
 pnpm test      # Tests (node:test)
-pnpm typen     # Typprüfung (tsc)
+pnpm typecheck     # Typprüfung (tsc)
 ```
 
 ```

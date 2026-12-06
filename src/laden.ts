@@ -1,6 +1,6 @@
 /** Rezepte aus JSON laden und prüfen. */
 import { readFileSync } from "node:fs";
-import type { Rezept } from "./typen.js";
+import type { Rezept } from "./typen.ts";
 
 const ist = {
   text: (x: unknown): x is string => typeof x === "string",

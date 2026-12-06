@@ -9,6 +9,8 @@
     "types": [],
     "lib": ["ES2023", "DOM"],
     "rootDir": "src",
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
     "outDir": ".vorlage-build"
   },
   "files": ["src/vorlage/vorlage.ts"]

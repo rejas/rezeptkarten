@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { dateiname, karteHtml, renderKarte, safe } from "../src/karte.js";
-import { uebersichtHtml } from "../src/uebersicht.js";
-import type { Rezept } from "../src/typen.js";
+import { dateiname, karteHtml, renderKarte, safe } from "../src/karte.ts";
+import { uebersichtHtml } from "../src/uebersicht.ts";
+import type { Rezept } from "../src/typen.ts";
 
 const bsp = (JSON.parse(readFileSync("daten/beispiel.json", "utf-8")) as Rezept[])[0]!;
 

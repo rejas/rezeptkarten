@@ -1,7 +1,7 @@
 /** Übersichtsseite (index.html): alle Rezepte mit Vorschau, Suche und Kategorien. */
-import { dateiname, esc } from "./karte.js";
-import { splitZutat } from "./exporte.js";
-import type { Rezept } from "./typen.js";
+import { dateiname, esc } from "./karte.ts";
+import { splitZutat } from "./exporte.ts";
+import type { Rezept } from "./typen.ts";
 
 export interface UebersichtOptionen {
   /** Ordner (relativ zur index.html, mit abschließendem /) bzw. "" für denselben Ordner. undefined = kein Link. */

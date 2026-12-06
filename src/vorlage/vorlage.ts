@@ -2,8 +2,8 @@
  * Browser-Teil der HTML-Vorlage (vorlage/Rezeptkarte-Vorlage.html).
  * Wird von scripts/bauen-vorlage.mjs mit karte.ts zu einer einzigen HTML-Datei zusammengesetzt.
  */
-import { FIT_JS, KARTE_CSS, esc, renderKarte } from "../karte.js";
-import type { Rezept } from "../typen.js";
+import { FIT_JS, KARTE_CSS, esc, renderKarte } from "../karte.ts";
+import type { Rezept } from "../typen.ts";
 
 const $ = <T extends HTMLElement>(id: string): T => document.getElementById(id) as T;
 let liste: Rezept[] = JSON.parse($("daten").textContent ?? "[]");

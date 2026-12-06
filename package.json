@@ -6,15 +6,15 @@
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
-    "einrichten": "playwright install chromium",
-    "bauen": "tsx src/cli.ts bauen",
+    "browser:install": "playwright install chromium",
+    "build": "tsx src/cli.ts bauen",
     "pdf": "tsx src/cli.ts pdf",
     "cooklang": "tsx src/cli.ts cooklang",
     "schema": "tsx src/cli.ts schema",
-    "uebersicht": "tsx src/cli.ts uebersicht",
-    "vorlage": "node scripts/bauen-vorlage.mjs",
+    "overview": "tsx src/cli.ts uebersicht",
+    "template": "node scripts/bauen-vorlage.mjs",
     "test": "node --import tsx --test test/*.test.ts",
-    "typen": "tsc --noEmit"
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",

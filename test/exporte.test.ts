@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { splitMenge, splitZutat, zuCooklang, zuSchemaOrg } from "../src/exporte.js";
-import type { Rezept } from "../src/typen.js";
+import { splitMenge, splitZutat, zuCooklang, zuSchemaOrg } from "../src/exporte.ts";
+import type { Rezept } from "../src/typen.ts";
 
 const bsp = (JSON.parse(readFileSync("daten/beispiel.json", "utf-8")) as Rezept[])[0]!;
 
