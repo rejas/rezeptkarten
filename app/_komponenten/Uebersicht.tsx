@@ -30,6 +30,8 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
   const [tag, setTag] = useState<string | null>(null);
   const [bereit, setBereit] = useState(false);
   // Filter aus der Adresse lesen (nach dem Laden, damit Server- und Client-HTML übereinstimmen) …
+  // Absichtlich im Effect: Server-HTML (statischer Export) und erster Client-Render müssen übereinstimmen.
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
     const f = bereinige(
       filterAusUrl(window.location.search),
@@ -41,6 +43,7 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
     setTag(f.tag);
     setBereit(true);
   }, [eintraege]);
+  /* eslint-enable react-hooks/set-state-in-effect */
   // … und bei jeder Änderung dort ablegen, damit Zurück/Vor ihn wiederherstellt.
   useEffect(() => {
     if (!bereit) return;
