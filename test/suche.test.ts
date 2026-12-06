@@ -29,3 +29,12 @@ test("Keine Treffer ergibt eine leere Liste", () => {
 test("Suche findet auch Tags", () => {
   assert.deepEqual(filtere(alle, "diabetiker", null).map((x) => x.slug), ["d"]);
 });
+
+test("Tag-Filter schränkt ein und lässt sich mit Kategorie und Suche kombinieren", () => {
+  assert.deepEqual(filtere(alle, "", null, "Diabetiker-geeignet").map((x) => x.slug), ["d"]);
+  assert.deepEqual(filtere(alle, "", "Kekse", "Diabetiker-geeignet").map((x) => x.slug), ["d"]);
+  assert.deepEqual(filtere(alle, "", "Brot", "Diabetiker-geeignet"), []);
+  assert.deepEqual(filtere(alle, "eiweiß", null, "Diabetiker-geeignet").map((x) => x.slug), ["d"]);
+  assert.deepEqual(filtere(alle, "mehl", null, "Diabetiker-geeignet"), []);
+  assert.equal(filtere(alle, "", null, null).length, 4);
+});

@@ -11,6 +11,7 @@ const CSS = `
 .ue .chips{display:flex;flex-wrap:wrap;gap:8px}
 .ue .chip{border:1px solid #B4531C;background:#fff;color:#B4531C;border-radius:999px;padding:5px 13px;font:inherit;font-size:14px;cursor:pointer}
 .ue .chip[aria-pressed=true]{background:#B4531C;color:#fff}
+.ue .tagchip{border-style:dashed}
 .ue main{padding:24px 32px 48px}
 .ue .raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .ue .kachel{display:block;padding:14px 16px;background:#fff;border:1px solid #D9C7AE;border-left:6px solid #E9B77E;border-radius:8px;color:inherit;text-decoration:none}
@@ -24,12 +25,18 @@ const CSS = `
 export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
   const [suche, setSuche] = useState("");
   const [kategorie, setKategorie] = useState<string | null>(null);
+  const [tag, setTag] = useState<string | null>(null);
   const kategorien = useMemo(() => {
     const zaehler = new Map<string, number>();
     for (const e of eintraege) zaehler.set(e.cat, (zaehler.get(e.cat) ?? 0) + 1);
     return [...zaehler].sort((a, b) => a[0].localeCompare(b[0], "de"));
   }, [eintraege]);
-  const treffer = useMemo(() => filtere(eintraege, suche, kategorie), [eintraege, suche, kategorie]);
+  const tags = useMemo(() => {
+    const zaehler = new Map<string, number>();
+    for (const e of eintraege) for (const t of e.tags) zaehler.set(t, (zaehler.get(t) ?? 0) + 1);
+    return [...zaehler].sort((a, b) => a[0].localeCompare(b[0], "de"));
+  }, [eintraege]);
+  const treffer = useMemo(() => filtere(eintraege, suche, kategorie, tag), [eintraege, suche, kategorie, tag]);
 
   return (
     <div className="ue">
@@ -62,6 +69,21 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
             </button>
           ))}
         </div>
+        {tags.length ? (
+          <div className="chips" aria-label="Tags">
+            {tags.map(([name, anzahl]) => (
+              <button
+                type="button"
+                className="chip tagchip"
+                key={name}
+                aria-pressed={tag === name}
+                onClick={() => setTag(tag === name ? null : name)}
+              >
+                {name} ({anzahl})
+              </button>
+            ))}
+          </div>
+        ) : null}
       </div>
       <main>
         {treffer.length ? (

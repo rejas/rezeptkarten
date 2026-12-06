@@ -51,3 +51,9 @@ test("Tags erscheinen als Marke in der Kopfzeile, ohne Tags keine Marke", () => 
   assert.doesNotMatch(renderKarte({ title: "T", cat: "Kekse" }), /class="tag"/);
   assert.match(KARTE_BLATT, /\.tag\{/);
 });
+
+test("Übersicht (HTML) enthält Tags für den Tag-Filter", () => {
+  const h = uebersichtHtml([{ ...bsp, tags: ["Diabetiker-geeignet"] }, { title: "Zweites" }]);
+  assert.match(h, /"g":\["Diabetiker-geeignet"\]/);
+  assert.match(h, /id="tg"/);
+});

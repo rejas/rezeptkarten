@@ -32,3 +32,9 @@ test("Kartenseite zeigt die Karte mit Blatt-CSS und Rücklink", async () => {
 test("Kartenseite mit unbekanntem Slug meldet einen Fehler", async () => {
   await assert.rejects(() => Kartenseite({ params: Promise.resolve({ slug: "gibt-es-nicht" }) }), /gibt-es-nicht/);
 });
+
+test("Übersicht bietet jeden vorkommenden Tag als Filter an", () => {
+  const tags = [...new Set(ladeAlle().flatMap((x) => x.rezept.tags ?? []))];
+  const html = renderToStaticMarkup(<Uebersichtsseite />);
+  for (const t of tags) assert.ok(html.includes(`>${t} (`), `Tag-Filter fehlt: ${t}`);
+});
