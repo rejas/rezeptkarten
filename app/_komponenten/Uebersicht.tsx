@@ -1,5 +1,6 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { filterAusUrl, filterZuUrl } from "../../src/filterurl.ts";
 import { filtere, type Eintrag } from "../../src/suche.ts";
 
 const CSS = `
@@ -26,6 +27,21 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
   const [suche, setSuche] = useState("");
   const [kategorie, setKategorie] = useState<string | null>(null);
   const [tag, setTag] = useState<string | null>(null);
+  const [bereit, setBereit] = useState(false);
+  // Filter aus der Adresse lesen (nach dem Laden, damit Server- und Client-HTML übereinstimmen) …
+  useEffect(() => {
+    const f = filterAusUrl(window.location.search);
+    setSuche(f.suche);
+    setKategorie(f.kategorie);
+    setTag(f.tag);
+    setBereit(true);
+  }, []);
+  // … und bei jeder Änderung dort ablegen, damit Zurück/Vor ihn wiederherstellt.
+  useEffect(() => {
+    if (!bereit) return;
+    const s = filterZuUrl({ suche, kategorie, tag });
+    window.history.replaceState(window.history.state, "", window.location.pathname + (s ? "?" + s : ""));
+  }, [bereit, suche, kategorie, tag]);
   const kategorien = useMemo(() => {
     const zaehler = new Map<string, number>();
     for (const e of eintraege) zaehler.set(e.cat, (zaehler.get(e.cat) ?? 0) + 1);

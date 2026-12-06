@@ -67,10 +67,15 @@ function zeige(){
   }).join('');
   z.textContent=l.length+(l.length===1?' Rezept':' Rezepte');
   leer.style.display=l.length?'none':'block';
+  speichere();
 }
 q.addEventListener('input',zeige);
 tg.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;tag=tag===b.dataset.t?'':b.dataset.t;tg.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tag?'true':'false'));zeige()});
 ch.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;kat=b.dataset.k;ch.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));zeige()});
+function speichere(){try{const p=new URLSearchParams();if(q.value.trim())p.set('q',q.value.trim());if(kat)p.set('kat',kat);if(tag)p.set('tag',tag);const s=p.toString();history.replaceState(null,'',location.pathname+location.search+(s?'#'+s:''))}catch(e){}}
+(function(){const p=new URLSearchParams(location.hash.replace(/^#/,''));q.value=p.get('q')||'';const k=p.get('kat')||'',t=p.get('tag')||'';
+if(kats.includes(k)){kat=k;ch.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===kat?'true':'false'))}
+if(tags.includes(t)){tag=t;tg.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tag?'true':'false'))}})();
 zeige();
 `;
 
