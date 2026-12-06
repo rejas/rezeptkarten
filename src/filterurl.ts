@@ -19,3 +19,8 @@ export function filterAusUrl(s: string): Filter {
   const p = new URLSearchParams(s.replace(/^[?#]/, ""));
   return { suche: p.get("q") ?? "", kategorie: p.get("kat") || null, tag: p.get("tag") || null };
 }
+
+/** Entfernt Kategorie und Tag, die nicht (mehr) vorkommen, damit eine alte Adresse nie eine leere Seite ohne aktiven Filter-Chip erzeugt. */
+export function bereinige(f: Filter, kategorien: string[], tags: string[]): Filter {
+  return { suche: f.suche, kategorie: f.kategorie !== null && kategorien.includes(f.kategorie) ? f.kategorie : null, tag: f.tag !== null && tags.includes(f.tag) ? f.tag : null };
+}

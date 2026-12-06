@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
-import { filterAusUrl, filterZuUrl } from "../../src/filterurl.ts";
+import { bereinige, filterAusUrl, filterZuUrl } from "../../src/filterurl.ts";
 import { filtere, type Eintrag } from "../../src/suche.ts";
 
 const CSS = `
@@ -30,12 +30,16 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
   const [bereit, setBereit] = useState(false);
   // Filter aus der Adresse lesen (nach dem Laden, damit Server- und Client-HTML übereinstimmen) …
   useEffect(() => {
-    const f = filterAusUrl(window.location.search);
+    const f = bereinige(
+      filterAusUrl(window.location.search),
+      eintraege.map((e) => e.cat),
+      eintraege.flatMap((e) => e.tags),
+    );
     setSuche(f.suche);
     setKategorie(f.kategorie);
     setTag(f.tag);
     setBereit(true);
-  }, []);
+  }, [eintraege]);
   // … und bei jeder Änderung dort ablegen, damit Zurück/Vor ihn wiederherstellt.
   useEffect(() => {
     if (!bereit) return;
