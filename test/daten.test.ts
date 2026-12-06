@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -19,11 +19,10 @@ test("Validierung meldet Fehler verständlich", () => {
 });
 
 // Die eigene Sammlung ist nicht im Repo (siehe .gitignore); der Test läuft nur, wenn sie vorhanden ist.
-test("Eigene Sammlung: gültig, Titel und Dateinamen eindeutig", { skip: !existsSync("daten/rezepte.json") }, () => {
-  const r = ladeRezepte("daten/rezepte.json");
+test("Eigene Sammlung: gültig, Titel und Dateinamen eindeutig", { skip: !existsSync("daten/rezepte") }, () => {
+  const r = ladeRezepte("daten/rezepte");
   assert.equal(new Set(r.map((x) => x.title)).size, r.length, "doppelte Titel");
   assert.equal(new Set(r.map(dateiname)).size, r.length, "doppelte Dateinamen");
-  JSON.parse(readFileSync("daten/rezepte.json", "utf-8"));
 });
 
 function tmpOrdner(dateien: Record<string, unknown>): string {

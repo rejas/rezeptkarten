@@ -92,6 +92,7 @@ This approach was run in a scratch copy: `tsc --noEmit` exit 0, 13 tests pass, `
 **Interfaces:**
 - Consumes: `slug` (`src/slug.ts`), `ladeRezepte`, `ladeVerzeichnis` (`src/laden.ts`).
 - Produces: `migriere(rezepte: Rezept[]): { datei: string; rezept: Rezept }[]` — one entry per input recipe, same order; `datei` is `slug(title) + ".json"`, a repeated name becomes `name-2.json`, `name-3.json`, … in order of appearance.
+- Produces: `migriereNach(rezepte: Rezept[], ziel: string): string[]` (writes the files, returns the file names; throws if `ziel` already holds `.json` files).
 - Produces: CLI `migrieren`: source defaults to `daten/rezepte.json`, target to `daten/rezepte/`; writes each recipe as `JSON.stringify(rezept, null, 2) + "\n"`; refuses (error, exit code 1) if the target folder already contains `.json` files.
 
 - [ ] **Step 1: Write failing tests**: titles `["A","A","a!"]` give files `["a.json","a-2.json","a-3.json"]`; running the writer into a temp folder and loading it with `ladeVerzeichnis` returns the same set of recipes (compare as JSON, sorted by title); a second run into the same folder fails.

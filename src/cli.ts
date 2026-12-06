@@ -5,6 +5,7 @@ import { parseArgs } from "node:util";
 import { zuCooklang, zuSchemaOrg } from "./exporte.ts";
 import { FIT_JS, dateiname, karteHtml } from "./karte.ts";
 import { ladeRezepte, standardPfad } from "./laden.ts";
+import { migriereNach } from "./migrieren.ts";
 import type { Rezept } from "./typen.ts";
 import { uebersichtHtml } from "./uebersicht.ts";
 
@@ -14,7 +15,9 @@ const HILFE = `Rezeptkarten
   pnpm pdf [datei]          Karten als PDF (und Vorschaubilder)
   pnpm cooklang [datei]     Cooklang-Dateien (.cook)
   pnpm schema [datei]       schema.org/Recipe als JSON
-  pnpm overview [datei]   Nur die Übersichtsseite
+  pnpm overview [datei]     Nur die Übersichtsseite
+  pnpm migrate [quelle] [ziel]
+                            Eine Sammlung (Liste) in einzelne Dateien teilen. Standard: daten/rezepte.json -> daten/rezepte/
   [datei]: JSON-Datei oder Ordner mit einer Datei pro Rezept. Standard: daten/rezepte/, sonst daten/beispiel/
 
 Optionen
@@ -26,7 +29,7 @@ Optionen
                             Nur für "uebersicht": Ordner der Dateien relativ zur index.html ("" = selber Ordner)
 `;
 
-const BEFEHLE = ["bauen", "pdf", "cooklang", "schema", "uebersicht", "html"] as const;
+const BEFEHLE = ["bauen", "pdf", "cooklang", "schema", "uebersicht", "html", "migrieren"] as const;
 type Befehl = (typeof BEFEHLE)[number];
 
 function schreibe(ordner: string, name: string, inhalt: string | Buffer): string {
@@ -86,6 +89,13 @@ export async function main(argv: string[]): Promise<void> {
   if (values.hilfe || !befehl || !BEFEHLE.includes(befehl)) {
     console.log(HILFE);
     process.exit(values.hilfe || !befehl ? 0 : 1);
+  }
+  if (befehl === "migrieren") {
+    const quelle = positionals[1] ?? "daten/rezepte.json";
+    const ziel = positionals[2] ?? "daten/rezepte";
+    const dateien = migriereNach(ladeRezepte(quelle), ziel);
+    console.log(`${dateien.length} Rezepte aus ${quelle} nach ${ziel}/ geschrieben. ${quelle} bleibt unverändert.`);
+    return;
   }
   const datei = positionals[1] ?? standardPfad();
   let rezepte = ladeRezepte(datei);

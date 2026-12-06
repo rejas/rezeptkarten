@@ -12,6 +12,7 @@
     "cooklang": "tsx src/cli.ts cooklang",
     "schema": "tsx src/cli.ts schema",
     "overview": "tsx src/cli.ts uebersicht",
+    "migrate": "tsx src/cli.ts migrieren",
     "template": "node scripts/bauen-vorlage.mjs",
     "test": "node --import tsx --test test/*.test.ts",
     "typecheck": "tsc --noEmit"
