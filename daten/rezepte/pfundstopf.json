@@ -1,0 +1,40 @@
+{
+  "title": "Pfundstopf",
+  "cat": "Hauptgericht",
+  "sub": "Für 8–10 Personen",
+  "meta": [
+    [
+      "1 ½ Std.",
+      "mit Deckel"
+    ],
+    [
+      "¾ Std.",
+      "ohne Deckel"
+    ],
+    [
+      "225 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "500 g|Rindergulasch (mit Salz würzen)",
+    "500 g|Schweinegulasch (mit Salz würzen)",
+    "500 g|mageres Dörrfleisch (mit Curry würzen)",
+    "500 g|Schweinemett (mit Salz und Pfeffer)",
+    "500 g|Rinderhack (mit Salz und Pfeffer)",
+    "500 g|Gemüsezwiebeln, in Scheiben",
+    "250 g|rote Paprika",
+    "250 g|grüne Paprika",
+    "1 Dose (850 ml)|Tomaten",
+    "2–3|Knoblauchzehen",
+    "2 Gläser (je 250 ml)|Mexiko-Sauce",
+    "250 g|süße Sahne"
+  ],
+  "steps": [
+    "Vorbereiten.|Die Paprika in Streifen oder Würfel schneiden. Von den Tomaten die Brühe abgießen und aufheben, die Tomaten zerdrücken.",
+    "Schichten.|Fleisch und Gemüse abwechselnd in einen Bräter schichten.",
+    "Soße.|Mexiko-Sauce mit Sahne verrühren, Tomatenflüssigkeit und zerdrückte Knoblauchzehen dazugeben und über das Fleisch geben.",
+    "Garen.|Das geschlossene Gefäß in den kalten Backofen unten einsetzen. 225° (200° Umluft): 1 ½ Stunden mit Deckel, ¾ Stunde ohne Deckel, 10 Minuten stromlos.",
+    "Servieren.|Vor dem Servieren gut durchrühren."
+  ]
+}

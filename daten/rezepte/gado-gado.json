@@ -1,0 +1,48 @@
+{
+  "title": "Gado Gado",
+  "cat": "Hauptgericht",
+  "sub": "Indonesischer Gemüseteller mit Erdnusssoße",
+  "src": "DER SPIEGEL · Nervennahrung (Verena Lugert)",
+  "meta": [
+    [
+      "4",
+      "Personen"
+    ]
+  ],
+  "ing": [
+    "##Soße",
+    "4|Knoblauchzehen",
+    "2 Stängel|Zitronengras",
+    "1 daumengroßes Stück|Ingwer",
+    "2|Schalotten",
+    "2 EL|Sambal Oelek",
+    "3 EL|Öl",
+    "50 g|Zucker",
+    "1/2 EL|Paprikapulver",
+    "1 EL|Tamarindenpaste",
+    "150 g|geröstete Erdnüsse",
+    "100 ml|Kokosmilch",
+    "##Gemüseplatte",
+    "2|Kartoffeln",
+    "2|Karotten",
+    "1/2 kleiner|Weißkohl",
+    "1 kleine Handvoll|Bohnensprossen",
+    "1 Handvoll|grüne Bohnen",
+    "4|Minigurken",
+    "2|Eier",
+    "100 g|Tofu",
+    "etwas|Öl zum Anbraten, Salz"
+  ],
+  "steps": [
+    "Würzpaste.|Knoblauch, Ingwer und Zitronengras mit Stab- oder Standmixer gut vermixen.",
+    "Anbraten.|Sambal Oelek, Zucker und die klein gewürfelten Schalotten zufügen und alles in einer Pfanne bei sanfter Hitze ca. 20 Minuten in 3 EL Öl anbraten.",
+    "Erdnüsse.|Erdnüsse klein hacken und mit 1/2 Tasse Wasser in einer Pfanne fünf Minuten sieden lassen.",
+    "Soße.|Zur Soße geben und mit Paprikapulver, Tamarindenpaste und Kokosmilch mischen.",
+    "Vorbereiten.|Eier hart kochen, schälen, vierteln oder halbieren. Minigurken der Länge nach vierteln, Möhren in schmale Streifen schneiden.",
+    "Tofu.|Tofu in Scheiben schneiden, anbraten, salzen.",
+    "Anrichten.|Bohnen, Weißkohlblätter und Bohnensprossen kurz blanchieren. Kartoffeln schälen, würfeln und weichkochen. Alles mit Karottenstreifen, Gurkenvierteln, Eiern, Tofu und der Soße anrichten."
+  ],
+  "notes": [
+    "Ohne die Eier ein rein veganes Gericht."
+  ]
+}

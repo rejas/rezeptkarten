@@ -1,0 +1,24 @@
+{
+  "title": "Kartoffelsuppe",
+  "cat": "Suppe & Eintopf",
+  "ing": [
+    "500 g|geschälte Kartoffeln, gewürfelt",
+    "200 g|Suppengemüse (Tiefkühl)",
+    "1|geschälte Zwiebel",
+    "1 Liter|Fleischbrühe",
+    "etwas|Sahne",
+    "1 EL|Mehl",
+    "nach Bedarf|Salz, Pfeffer, Muskatnuss"
+  ],
+  "meta": [
+    [
+      "ca. 30 Min.",
+      "Garzeit"
+    ]
+  ],
+  "steps": [
+    "Kochen.|Kartoffeln, Suppengemüse und Zwiebel in der Fleischbrühe gar kochen lassen, Garzeit ca. 30 Minuten.",
+    "Passieren.|Durch ein Sieb streichen.",
+    "Binden.|Etwas Sahne mit 1 EL Mehl verrühren und dazugeben, mit Salz, Pfeffer und Muskatnuss abschmecken."
+  ]
+}

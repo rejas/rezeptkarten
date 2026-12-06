@@ -1,0 +1,30 @@
+{
+  "title": "Kaiserbraten in Schmandsoße",
+  "cat": "Hauptgericht",
+  "sub": "Für 6 Personen",
+  "meta": [
+    [
+      "1 Std. + 1 Std.",
+      "Braten / Überbacken"
+    ],
+    [
+      "160–170 °C",
+      "Backofen"
+    ]
+  ],
+  "ing": [
+    "2 kg|Kaiserbraten",
+    "1 großes Glas|Paprika (Streifen)",
+    "1 große Dose|Champignons",
+    "3|Zwiebeln, gewürfelt",
+    "2 Becher|Schmand",
+    "3 Becher|Sahne",
+    "2 Flaschen|Zigeuner- oder Chilisoße (Kühne, Kraft oder Heinz)"
+  ],
+  "steps": [
+    "Braten.|Den Kaiserbraten 1 Stunde im Bratschlauch bei 160–170° braten.",
+    "Schichten.|Wenn er kalt ist, in Scheiben schneiden und in eine Auflaufform legen. Paprika, Champignons und Zwiebeln darübergeben.",
+    "Soße.|Schmand, Sahne und Soße miteinander verrühren und über das Gemüse geben.",
+    "Garen.|1 Stunde bei 160° in den Backofen geben. Dazu Spätzle und grünen Salat."
+  ]
+}

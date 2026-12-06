@@ -1,0 +1,65 @@
+{
+  "title": "New York Cheesecake Low Carb",
+  "cat": "Kuchen & Torten",
+  "tags": ["Diabetiker-geeignet"],
+  "fname": "New York Cheesecake Low Carb",
+  "sub": "KE-optimiertes Rezept für die 28er Springform.",
+  "meta": [
+    [
+      "12 Stücke",
+      "Ergibt"
+    ],
+    [
+      "28 cm",
+      "Springform"
+    ],
+    [
+      "180 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "##Boden",
+    "200 g|Low-Carb-Kekse (z. B. Mandelmehl-Kekse)",
+    "100 g|geschmolzene Butter",
+    "##Cheesecake-Masse",
+    "2|Eier",
+    "100 g|Zucker + 100 g Erythrit",
+    "600 g|Frischkäse",
+    "250 g|Magerquark",
+    "200 ml|Sahne",
+    "4 EL|Zitronensaft",
+    "3 EL|Speisestärke",
+    "##Guss",
+    "600 g|Schmand",
+    "4 EL|Erythrit",
+    "2 EL|Zitronensaft",
+    "1 TL|Vanilleextrakt"
+  ],
+  "steps": [
+    "##Boden",
+    "Kekse zerbröseln.|Low-Carb-Kekse in einem Gefrierbeutel fein zerbröseln und mit der geschmolzenen Butter vermengen.",
+    "Vorbacken.|Gleichmäßig fest in die Springform drücken und bei 180 °C 5 Minuten auf mittlerer Schiene vorbacken.",
+    "##Cheesecake-Masse",
+    "Aufschlagen.|Eier mit Zucker und Erythrit ca. 3 Minuten schaumig schlagen.",
+    "Cremen.|Frischkäse, Quark, Sahne und Zitronensaft zugeben und lange gründlich rühren, dann die Speisestärke unterrühren, bis die Masse glatt ist.",
+    "Backen.|Auf den vorgebackenen Boden geben und ca. 45 Minuten backen, bis der Rand leicht Farbe bekommt.",
+    "##Guss",
+    "Guss.|Schmand, Erythrit, Zitronensaft und Vanilleextrakt glatt verrühren, auf den heißen Kuchen geben und weitere 5 Minuten backen.",
+    "Abkühlen.|Ofen ausschalten, Tür einen Spalt öffnen und den Kuchen darin abkühlen lassen, dann über Nacht in den Kühlschrank stellen."
+  ],
+  "notes": [
+    "Erythrit zählt nicht als KE. Reines Erythrit kann kühlend schmecken, die 50/50-Mischung mit Zucker vermeidet das."
+  ],
+  "nut": [
+    [
+      "~2,2 KE",
+      "Low Carb"
+    ],
+    [
+      "~3,8 KE",
+      "Original"
+    ]
+  ],
+  "nutper": "pro Stück (1/12)"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Alpenbrot",
+  "cat": "Plätzchen & Gebäck",
+  "src": "Nach ARD-Buffet – Back-Attacke mit Annie",
+  "meta": [
+    [
+      "10–15 Min.",
+      "Backzeit"
+    ],
+    [
+      "180 °C",
+      "Umluft"
+    ]
+  ],
+  "ing": [
+    "##Teig",
+    "500 g|Mehl",
+    "250 g|Butter",
+    "250 g|Zucker",
+    "2|Eier",
+    "1 TL|Backpulver",
+    "30 g|Kakao",
+    "1 Prise|Zimt",
+    "1 Prise|gemahlene Nelken",
+    "1 Prise|Kardamom",
+    "##Guss",
+    "150 g|Puderzucker",
+    "1 EL|Zitronensaft",
+    "nach Bedarf|warmes Wasser"
+  ],
+  "steps": [
+    "Teig kneten.|Alle Zutaten für den Teig in einer großen Schüssel verkneten.",
+    "Rollen formen.|Den Teig in 6 gleich große Portionen teilen und zu 6 Rollen formen, die quer über ein mit Backpapier belegtes Blech passen.",
+    "Backen.|Je drei Rollen auf ein Blech legen und 10–15 Minuten bei 180 Grad Umluft backen.",
+    "Guss rühren.|Die Zutaten für den Guss verrühren, vorsichtig mit der Flüssigkeit. Tipp: den Guss in 2 Portionen zubereiten.",
+    "Glasieren.|Den Guss nach dem Backen sofort dick auf die Rollen streichen.",
+    "Schneiden.|Noch warm diagonal in 2 cm breite Streifen schneiden und auskühlen lassen."
+  ]
+}

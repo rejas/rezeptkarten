@@ -1,0 +1,47 @@
+{
+  "title": "Apfelkuchen",
+  "cat": "Kuchen & Torten",
+  "meta": [
+    [
+      "50–60 Min.",
+      "Backzeit"
+    ],
+    [
+      "200 °C",
+      "Backofen"
+    ],
+    [
+      "2 Std.",
+      "Teig kühlen"
+    ]
+  ],
+  "ing": [
+    "##Knetteig",
+    "300 g|Mehl",
+    "200 g|Butter",
+    "175 g|Zucker",
+    "1|Ei",
+    "##Füllung",
+    "1 kg|säuerliche Äpfel (ca. 1,5 Pfund geschält)",
+    "50 g|Rosinen",
+    "50 g|Zucker",
+    "1 TL|Zimt",
+    "1|Zitrone (Saft)",
+    "##Guss und Glasur",
+    "2|Eier",
+    "3 EL|Milch",
+    "1 EL|Zucker",
+    "1 EL|Vanille-Puddingpulver",
+    "120 g|Puderzucker",
+    "etwas|Zitronensaft"
+  ],
+  "steps": [
+    "Teig herstellen.|Knetteig aus Mehl, Butter, Zucker und Ei herstellen und 2 Stunden im Kühlschrank ruhen lassen.",
+    "Äpfel mischen.|Äpfel in dünne Scheiben schneiden und mit Rosinen, Zucker, Zimt und Zitronensaft vermischen.",
+    "Boden und Rand.|Die Hälfte des Teiges zwischen Frischhaltefolie auf Größe des Springformbodens ausrollen. Ein Viertel des Teiges als ca. 3 cm hohen Rand in die Form drücken. Teig mit einer Gabel einstechen.",
+    "Füllen.|Apfelmischung darauf verteilen. Eier, Milch, Zucker und Puddingpulver verquirlen und über die Äpfel geben.",
+    "Deckel.|Den Rest des Teiges zwischen Folie ausrollen und als Deckel über die Äpfel legen.",
+    "Backen.|Backofen auf 200 Grad vorheizen. 50–60 Minuten auf der 2. Schiene backen, aus der Form nehmen und erkalten lassen.",
+    "Glasieren.|Puderzucker mit etwas Zitronensaft verrühren und als Glasur über den Kuchen geben."
+  ]
+}

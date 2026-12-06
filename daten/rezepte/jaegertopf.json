@@ -1,0 +1,41 @@
+{
+  "title": "Jägertopf",
+  "cat": "Hauptgericht",
+  "sub": "Für 10 Personen",
+  "meta": [
+    [
+      "24 Std.",
+      "Durchziehen"
+    ],
+    [
+      "2 ½ Std.",
+      "Garzeit"
+    ],
+    [
+      "190 °C",
+      "Backofen"
+    ]
+  ],
+  "ing": [
+    "2 kg|Schnitzelfleisch oder Geschnetzeltes",
+    "1 Pck.|Maggi Gewürzmischung Nr. 1",
+    "2 Pck.|Chester Schmelzkäse-Scheiben",
+    "3 Stangen|Lauch",
+    "4 Dosen (je 420 g)|Champignons, ohne Saft",
+    "2 Streifen|geräucherter Speck (oder 1 Pck. gewürfeltes Dörrfleisch)",
+    "6 dicke|Zwiebeln",
+    "3 Pck.|Jägersauce",
+    "4 Becher|Sahne"
+  ],
+  "steps": [
+    "Fleisch schichten.|Fleisch klein schneiden und mit der Würzmischung vermengen. Das rohe Fleisch in einen geölten Bräter geben, den Käse darüberlegen und den klein geschnittenen Lauch darauf verteilen.",
+    "Speck.|Bauchspeck in Würfel schneiden, dünsten und erkalten lassen.",
+    "Belegen.|Champignons und Zwiebelringe über den Lauch verteilen, dann den gedünsteten Speck darübergeben.",
+    "Sauce.|Jägersaucen-Pulver mit Sahne verrühren und über dem Fleischtopf verteilen.",
+    "Ziehen lassen.|Den Fleischtopf 24 Stunden in den Kühlschrank stellen.",
+    "Garen.|2 ½ Stunden bei 190 Grad mit geschlossenem Deckel im Backofen garen, danach alles umrühren."
+  ],
+  "notes": [
+    "Dazu Reis, Nudeln oder Stangenbrot und frische Salate."
+  ]
+}

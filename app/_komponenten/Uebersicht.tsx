@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { link } from "../_basis.ts";
 import { bereinige, filterAusUrl, filterZuUrl } from "../../src/filterurl.ts";
 import { filtere, type Eintrag } from "../../src/suche.ts";
 
@@ -109,7 +110,7 @@ export function Uebersicht({ eintraege }: { eintraege: Eintrag[] }) {
         {treffer.length ? (
           <div className="raster">
             {treffer.map((e) => (
-              <a className="kachel" key={e.slug} href={`/rezept/${e.slug}/`}>
+              <a className="kachel" key={e.slug} href={link(`/rezept/${e.slug}/`)}>
                 <span>{e.cat}</span>
                 <h2>{e.title}</h2>
                 {e.tags.map((t) => (

@@ -1,0 +1,57 @@
+{
+  "title": "Rappie Pie",
+  "cat": "Hauptgericht",
+  "sub": "Kanadischer Auflauf mit geraspelten Kartoffeln",
+  "src": "Bild der Frau · bildderfrau.de",
+  "meta": [
+    [
+      "8",
+      "Portionen"
+    ],
+    [
+      "40 Min.",
+      "Zubereitung"
+    ],
+    [
+      "1 Std.",
+      "Backzeit"
+    ],
+    [
+      "180 °C",
+      "Umluft"
+    ]
+  ],
+  "ing": [
+    "2 EL|Butter",
+    "2|Zwiebeln",
+    "2 l|Hühnerbrühe",
+    "1 kg|Hühnerbrust",
+    "2,5 kg|Kartoffeln",
+    "|Salz, Pfeffer"
+  ],
+  "steps": [
+    "Zwiebeln.|Butter in einer Pfanne zerlassen, Zwiebeln abziehen, fein hacken und in der Butter bei mittlerer Hitze goldgelb dünsten.",
+    "Hähnchen.|Hühnerbrühe aufkochen, die in grobe Stücke geschnittene Hähnchenbrust hineingeben und ca. 20 Minuten köcheln lassen. Fleisch mit einer Schaumkelle herausnehmen, beides beiseitestellen.",
+    "Kartoffelmasse.|Kartoffeln schälen und klein raspeln, in einem sauberen Baumwolltuch gut auswringen. In eine Schüssel geben, mit Salz und Pfeffer würzen und so viel Hühnerbrühe aufgießen, dass die Masse etwa die Konsistenz von Haferbrei hat.",
+    "Schichten.|Eine große Auflaufform mit Butter einfetten, die Hälfte der Kartoffelmasse hineingeben, Zwiebeln darauf verteilen, dann die Hähnchenbrust. Die restliche Kartoffelmasse als oberste Schicht darübergeben.",
+    "Backen.|Ofen auf 180 Grad Umluft vorheizen und den Auflauf eine Stunde backen, dabei immer wieder etwas Hühnerbrühe darüber verteilen, damit er nicht austrocknet."
+  ],
+  "nut": [
+    [
+      "434",
+      "kcal"
+    ],
+    [
+      "6 g",
+      "Fett"
+    ],
+    [
+      "55 g",
+      "Kohlenhydrate"
+    ],
+    [
+      "35 g",
+      "Eiweiß"
+    ]
+  ]
+}

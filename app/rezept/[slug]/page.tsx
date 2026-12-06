@@ -1,4 +1,5 @@
 import { KARTE_BLATT } from "../../../src/karte.ts";
+import { link } from "../../_basis.ts";
 import { ladeAlle } from "../../_daten.ts";
 import { Anpassen } from "../../_komponenten/Anpassen.tsx";
 import { Karte } from "../../_komponenten/Karte.tsx";
@@ -17,7 +18,7 @@ export default async function Kartenseite({ params }: { params: Promise<{ slug: 
     <main style={{ width: 794, margin: "0 auto", padding: "16px 0 48px" }}>
       <style>{KARTE_BLATT}</style>
       <p style={{ margin: "0 0 12px" }}>
-        <a href="/" style={{ color: "#B4531C" }}>
+        <a href={link("/")} style={{ color: "#B4531C" }}>
           ← Alle Rezepte
         </a>
       </p>

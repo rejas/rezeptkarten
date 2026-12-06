@@ -1,0 +1,30 @@
+{
+  "title": "Mousse au Chocolat",
+  "cat": "Dessert",
+  "fname": "Mousse au Chocolat",
+  "meta": [
+    [
+      "3–4 Std.",
+      "Kühlen"
+    ]
+  ],
+  "ing": [
+    "200 g|Zartbitter-Schokolade (Sarotti bitter)",
+    "3|Eigelb",
+    "2 EL|feiner Zucker",
+    "3|Eiweiß",
+    "1 Prise|Salz",
+    "1 EL|feiner Zucker",
+    "200 ml|Schlagsahne (1/5 Liter)"
+  ],
+  "steps": [
+    "Schokolade schmelzen.|Im Wasserbad oder in der Mikrowelle schmelzen (2 Minuten bei 500 W).",
+    "Creme.|Eigelb mit 2 EL Zucker mit dem Handrührgerät zu einer hellgelben Creme schlagen, die geschmolzene, noch warme Schokolade mit dem Schneebesen vorsichtig unterziehen.",
+    "Unterheben.|Eiweiß mit der Prise Salz und 1 EL feinem Zucker steif schlagen und unter die Creme heben. Zum Schluss die steif geschlagene Sahne unterheben.",
+    "Kühlen.|Ca. 3–4 Stunden zugedeckt im Kühlschrank kühlen. Die Konsistenz soll zartcremig sein."
+  ],
+  "sub": "Für 5–6 Personen",
+  "notes": [
+    "Zwei Fassungen zusammengeführt: eine mit Schokolade „Sarotti bitter“, eine „von Gudrun“ mit einer Prise Salz."
+  ]
+}

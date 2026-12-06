@@ -1,0 +1,36 @@
+{
+  "title": "Bienenstich-Muffins",
+  "cat": "Muffins",
+  "src": "Aus gofeminin.de – „Unser weltbestes Rezept“",
+  "ing": [
+    "##Teig",
+    "250 g|Mehl",
+    "2 TL|Backpulver",
+    "50 g|gemahlene Mandeln",
+    "150 g|weiche Butter",
+    "130 g|Zucker",
+    "2|Eier",
+    "300 g|saure Sahne",
+    "##Mandelbelag",
+    "2 EL|Honig",
+    "50 g|Sahne",
+    "200 g|Mandelblättchen",
+    "##Füllung",
+    "400 ml|Milch",
+    "1 Pkg.|Vanillepuddingpulver",
+    "60 g|Zucker",
+    "250 g|Sahne",
+    "2 Pkg.|Sahnesteif"
+  ],
+  "steps": [
+    "Vorbereiten.|Backofen vorheizen (Temperatur fehlt im gespeicherten Ausdruck). Muffinblech mit Papierförmchen auslegen. Mehl, Backpulver und Mandeln mischen.",
+    "Mandelmasse.|In einem Topf 40 g der Butter, 40 g des Zuckers, Honig und Sahne aufkochen, vom Herd nehmen und die Mandelblättchen dazugeben.",
+    "Teig.|Die restliche Butter cremig aufschlagen, den Rest vom Zucker, die Eier und die saure Sahne nach und nach zugeben. Die Mehl-Mischung unterheben.",
+    "Backen.|Teig auf die Mulden verteilen, die Mandelblättchen-Mischung daraufgeben und auf mittlerer Schiene backen (Backzeit fehlt im Ausdruck).",
+    "Pudding.|4 EL der Milch mit Puddingpulver und Zucker verrühren. Die restliche Milch aufkochen, Pudding-Mischung einrühren, nochmals kurz aufkochen, mit Folie abdecken und komplett auskühlen lassen.",
+    "Füllen.|Muffins quer halbieren. Sahne mit Sahnesteif aufschlagen, den Pudding vorsichtig unterheben, auf die unteren Hälften geben und die oberen daraufsetzen."
+  ],
+  "notes": [
+    "Tipp: Die Füllung ca. 15 Minuten im Spritzbeutel in den Kühlschrank legen, dann wird sie fester."
+  ]
+}

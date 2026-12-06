@@ -1,0 +1,40 @@
+{
+  "title": "Überbackene Krautwickel",
+  "cat": "Hauptgericht",
+  "sub": "mit Kartoffelpüree",
+  "src": "Rezept von Otto Koch · ARD-Buffet",
+  "meta": [
+    [
+      "ca. 30 Min.",
+      "Garzeit"
+    ],
+    [
+      "200 °C",
+      "Ofen"
+    ]
+  ],
+  "ing": [
+    "1|Brötchen vom Vortag",
+    "350 ml|Milch",
+    "50 g|Zwiebel, fein geschnitten",
+    "50 g|geräucherter Bauchspeck, fein gewürfelt",
+    "1/2 Bund|Petersilie, fein gehackt",
+    "200 g|Schweinehackfleisch",
+    "1|Ei",
+    "1|Knoblauchzehe, gepresst",
+    "4|hellgrüne Wirsingblätter (ersatzweise Spitzkohl)",
+    "100 ml|braune Bratensauce",
+    "1/8 l|trockener Rotwein",
+    "4 Scheiben|Käse (Emmentaler oder Edamer)",
+    "300 g|Kartoffeln, mehlig kochend",
+    "30 g|Butter",
+    "|Salz, Pfeffer, milder Paprika, Muskat, Butterschmalz"
+  ],
+  "steps": [
+    "Brötchen.|In dünne Scheiben schneiden und mit 1/4 l heißer Milch begießen.",
+    "Füllung.|Zwiebel und Speckwürfel in Butterschmalz anschwitzen, Petersilie untermischen und zu den Brötchenscheiben geben. Mit Hackfleisch und Ei gut vermischen und mit Knoblauch, Salz, Pfeffer und Paprika würzen.",
+    "Wickeln.|Wirsingblätter in kochendem Salzwasser kurz blanchieren, abtropfen lassen, mit der Hackfleischmasse füllen und kleine Röllchen formen.",
+    "Überbacken.|Die Krautwickel eng in eine feuerfeste Form schichten, mit Bratensauce und Rotwein übergießen, würzen, den Käse darauflegen und im 200 Grad heißen Ofen ca. 30 Minuten garen.",
+    "Püree.|Kartoffeln schälen, in Salzwasser weich kochen und durch die Presse drücken. Die restliche Milch erhitzen, mit der Butter unter die Kartoffeln mischen und mit Salz, Pfeffer und Muskat abschmecken. Dazu servieren."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Zucchini mit Krabben",
+  "cat": "Hauptgericht",
+  "meta": [
+    [
+      "25 Min.",
+      "Gratin"
+    ],
+    [
+      "45 Min.",
+      "Reis"
+    ],
+    [
+      "225 °C",
+      "vorgeheizt"
+    ]
+  ],
+  "ing": [
+    "##Gratin",
+    "2|Zucchini",
+    "1|Zwiebel",
+    "etwas|Dörrfleisch, gewürfelt",
+    "1 EL|Butter",
+    "200 g|Krabben",
+    "##Béchamel",
+    "30 g|Butter",
+    "30 g|Mehl",
+    "300 ml|Milch",
+    "125 g|geriebener Käse",
+    "|Salz, Pfeffer, Muskat",
+    "##Reis",
+    "160 g|Reis",
+    "320 ml|Wasser",
+    "1 EL|Fett",
+    "|Salz, Curry"
+  ],
+  "steps": [
+    "Béchamel.|Aus Butter, Mehl und Milch eine Soße kochen, den Käse unterrühren, mit Salz, Pfeffer und Muskat würzen.",
+    "Gratin.|Zucchini, Zwiebel und Dörrfleisch in Butter anbraten, mit den Krabben in eine Auflaufform geben und die Soße darübergießen. Ohne Deckel bei 225 Grad 25 Minuten backen.",
+    "Reis.|Reis mit Wasser, Salz, Curry und Fett in einer Auflaufform mit Deckel bei vorgeheizten 225 Grad 45 Minuten garen."
+  ],
+  "notes": [
+    "Die genaue Zubereitung der Zucchini ist im Originaldokument nur als Zutatenliste notiert, die Schritte sind sinngemäß ergänzt."
+  ]
+}

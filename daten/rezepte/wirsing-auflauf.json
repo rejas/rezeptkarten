@@ -1,0 +1,30 @@
+{
+  "title": "Wirsing-Auflauf",
+  "cat": "Hauptgericht",
+  "src": "Rezept von Vincent Klink · ARD-Buffet",
+  "meta": [
+    [
+      "ca. 40 Min.",
+      "Garzeit"
+    ],
+    [
+      "180 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "400 g|Wirsing",
+    "100 g|Champignons",
+    "2|Schalotten, fein gewürfelt",
+    "100 ml|Gemüsebrühe",
+    "100 ml|Sahne",
+    "2|Eier",
+    "150 g|Bergkäse, gerieben",
+    "nach Bedarf|Salz, Pfeffer, Muskat, Butter"
+  ],
+  "steps": [
+    "Gemüse.|Wirsing in Streifen, Champignons blättrig schneiden. Schalottenwürfel in Butter anschwitzen, Champignons und Wirsing zugeben, würzen, mit Gemüsebrühe ablöschen und 10 Minuten dünsten.",
+    "Guss.|In der Zwischenzeit Sahne mit Eiern und Käse mischen und mit wenig Salz, Pfeffer und Muskat abschmecken.",
+    "Backen.|Wirsingstreifen in eine gefettete Auflaufform geben, mit der Sahne-Mischung übergießen und im 180 Grad heißen Backofen ca. 40 Minuten garen."
+  ]
+}

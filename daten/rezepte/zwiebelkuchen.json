@@ -1,0 +1,39 @@
+{
+  "title": "Zwiebelkuchen",
+  "cat": "Brot & Herzhaftes",
+  "sub": "Rezept von Erna · ½ Rezept ergibt 1 rundes Blech",
+  "meta": [
+    [
+      "ca. 25 + 5–10 Min.",
+      "Backzeit"
+    ],
+    [
+      "200 °C",
+      "vorgeheizt"
+    ]
+  ],
+  "ing": [
+    "##Teig",
+    "500 g|Mehl",
+    "1 Pck.|Trockenhefe",
+    "2|Eier",
+    "60 g|Margarine",
+    "1–2 EL|Essig",
+    "1 TL|Salz",
+    "3/8 l|Wasser (besser die Hälfte)",
+    "##Belag",
+    "1,5–2 kg|Zwiebeln",
+    "500 g|geräucherter Speck",
+    "4|Eier",
+    "1 Becher (150 g)|Crème fraîche",
+    "1 Becher (250 g)|Sahne",
+    "|Kümmel, Pfeffer, Salz"
+  ],
+  "steps": [
+    "Teig.|Mehl und Hefe gut vermischen, Margarine, Eier, Essig, Salz und Wasser zugeben und durchkneten. Den Teig abdecken und an einem warmen Ort gehen lassen.",
+    "Belag.|Zwiebeln in Ringe schneiden. Den gewürfelten Speck auslassen, die Speckwürfel aus der Pfanne nehmen und im Fett die Zwiebeln goldgelb braten.",
+    "Teig ausbreiten.|Den Teig nochmals kräftig durchkneten, auf einem gefetteten Backblech verteilen und nochmals gehen lassen.",
+    "Belegen.|Die abgekühlten Zwiebeln auf den Teig verteilen. Eier, Sahne, Crème fraîche, Kümmel, Pfeffer und Salz verrühren und darübergeben.",
+    "Backen.|Bei 200 °C (vorgeheizt) ca. 25 Min. backen. Die Speckwürfel entweder gleich oder nach 25 Min. verteilen, dann noch 5–10 Min. weiterbacken."
+  ]
+}

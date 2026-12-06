@@ -1,0 +1,23 @@
+{
+  "title": "Limoncello",
+  "cat": "Likör & Getränke",
+  "src": "Von Charlotte",
+  "meta": [
+    [
+      "2 Wochen",
+      "Ruhezeit"
+    ]
+  ],
+  "ing": [
+    "15|ungespritzte Zitronen",
+    "1 Liter|96 % Alkohol",
+    "1/2 Liter|Wasser",
+    "1 kg|weißer Zucker"
+  ],
+  "steps": [
+    "Schalen schälen.|Die Zitronen wie einen Apfel schälen. Den Saft nach eigenen Wünschen verwerten, evtl. einfrieren.",
+    "Ansetzen.|Alkohol mit den Zitronenschalen in einen Topf geben und eine Woche lang täglich einmal umrühren.",
+    "Zuckerwasser.|Nach einer Woche Wasser mit Zucker aufkochen und abkühlen lassen. Zitronenschalen und Alkohol zum Zuckerwasser geben, rühren und wieder eine Woche stehen lassen, dabei täglich einmal umrühren.",
+    "Abseihen.|Insgesamt zwei Wochen ruhen lassen, dann alles absieben. Prost!"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Nussecken",
+  "cat": "Plätzchen & Gebäck",
+  "sub": "Von Frau Geiß",
+  "meta": [
+    [
+      "25 Min.",
+      "Backzeit"
+    ],
+    [
+      "175 °C",
+      "Backofen"
+    ]
+  ],
+  "ing": [
+    "##Knetteig",
+    "300 g|Mehl",
+    "1 TL|Backpulver",
+    "100 g|Zucker",
+    "1 Pck.|Vanillezucker",
+    "2|Eier",
+    "125 g|Butter",
+    "5 EL|Aprikosenmarmelade",
+    "##Nussmasse",
+    "200 g|Butter, flüssig",
+    "200 g|Zucker",
+    "1 Pck.|Vanillezucker",
+    "200 g|Kokosflocken",
+    "200 g|gemahlene Nüsse",
+    "zum Verzieren|Schokolade"
+  ],
+  "steps": [
+    "Teig.|Einen Knetteig herstellen, auf einem viereckigen Backblech verteilen und mit der Aprikosenmarmelade bestreichen.",
+    "Nussmasse.|Butter, Zucker, Vanillezucker, Kokosflocken und Nüsse miteinander verrühren und auf die Marmelade geben.",
+    "Backen.|25 Minuten bei 175 Grad backen.",
+    "Schneiden.|Nach dem Backen sofort auf dem Blech erst in Vierecke und dann in Dreiecke schneiden, abkühlen lassen und mit Schokolade verzieren."
+  ]
+}

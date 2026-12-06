@@ -1,0 +1,41 @@
+{
+  "title": "Mandelplätzchen",
+  "cat": "Plätzchen & Gebäck",
+  "sub": "Schnell geformt, ohne Ausrollen – mit Eiweißpulver und Mandeln.",
+  "tags": [
+    "Diabetiker-geeignet"
+  ],
+  "src": "Rezept: mit-diabetes.de",
+  "meta": [
+    [
+      "10–15 Min.",
+      "Backzeit"
+    ],
+    [
+      "ca. 30 Stück",
+      "Ergibt"
+    ],
+    [
+      "140 °C",
+      "Backtemperatur"
+    ]
+  ],
+  "ing": [
+    "100 g|Butter, weich",
+    "70 g|Eiweißpulver, Vanille",
+    "100 g|Mandeln, gerieben",
+    "2|Eier",
+    "½ TL|Natron",
+    "n. Geschmack|Süßstoff",
+    "optional|Mandelblättchen"
+  ],
+  "steps": [
+    "Teig rühren.|Butter, Eiweißpulver, Mandeln, Eier, Natron und Süßstoff zu einem geschmeidigen Teig verrühren.",
+    "Häufchen setzen.|Mit einem Löffel etwa 30 kleine Häufchen auf ein mit Backpapier belegtes Blech setzen.",
+    "Flach drücken.|Die Häufchen leicht flachdrücken und nach Wunsch mit Mandelblättchen belegen.",
+    "Backen.|Bei 140 °C 10–15 Minuten backen, bis die Plätzchen goldbraun und fest sind."
+  ],
+  "notes": [
+    "Die Quelle nennt keine Nährwerte. Für Kohlenhydrate und BE die Zutaten bei Bedarf selbst durchrechnen."
+  ]
+}

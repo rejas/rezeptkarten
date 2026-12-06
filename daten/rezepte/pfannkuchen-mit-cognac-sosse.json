@@ -1,0 +1,39 @@
+{
+  "title": "Pfannkuchen mit Cognac-Soße",
+  "cat": "Hauptgericht",
+  "ing": [
+    "##Pfannkuchen",
+    "2|Eier",
+    "200 g|Mehl",
+    "1 Pck.|Vanillezucker",
+    "1 1/2 TL|Backpulver",
+    "|Salz",
+    "400 ml|Milch",
+    "##Cognac-Soße",
+    "50 g|Speck",
+    "1|Zwiebel",
+    "4 EL|Olivenöl",
+    "1|Lorbeerblatt",
+    "4 EL|Cognac",
+    "1 EL|Senf",
+    "150 ml|Sahne",
+    "|Salz, Pfeffer, Petersilie",
+    "##Rettich",
+    "|Rettich",
+    "1|Zitrone (Saft)",
+    "1 TL|Zucker",
+    "|Sahne"
+  ],
+  "steps": [
+    "##Cognac-Soße",
+    "Anbraten.|Speck und Zwiebel würfeln. Olivenöl mit Lorbeerblatt erhitzen, das Fleisch anbraten und herausnehmen. Speck und Zwiebeln im Bratenfett anbraten.",
+    "Soße.|Cognac und Senf hinzufügen, dann Sahne, Salz, Pfeffer und Petersilie. Das Fleisch in der Soße ziehen lassen.",
+    "##Rettich",
+    "Rettichsalat.|Rettich schälen, raspeln, salzen und stehen lassen. Ausdrücken, Zitronensaft, Zucker und Sahne hinzufügen.",
+    "##Pfannkuchen",
+    "Teig.|Eier, Mehl, Vanillezucker, Backpulver, Salz und Milch zu einem Pfannkuchenteig verrühren."
+  ],
+  "notes": [
+    "Im Originaldokument fehlt die Beschreibung, wie die Pfannkuchen gebacken und serviert werden."
+  ]
+}

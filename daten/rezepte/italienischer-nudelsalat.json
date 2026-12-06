@@ -1,0 +1,41 @@
+{
+  "title": "Italienischer Nudelsalat",
+  "cat": "Salat & Beilagen",
+  "sub": "mit Zucchini und getrockneten Tomaten",
+  "src": "Chefkoch · Verfasser: Kochbiest",
+  "meta": [
+    [
+      "4",
+      "Portionen"
+    ],
+    [
+      "35 Min.",
+      "Zubereitung"
+    ],
+    [
+      "normal",
+      "Schwierigkeit"
+    ]
+  ],
+  "ing": [
+    "250 g|Nudeln (Spaghetti)",
+    "1|Zucchini",
+    "1 Pck.|Kräuter (TK), italienische Art",
+    "1 kl. Glas|Tomaten, getrocknet, in Öl eingelegt",
+    "1 Pck.|Parmesan, gerieben",
+    "1|Zwiebel",
+    "etwas|Knoblauch",
+    "|Olivenöl, Salz",
+    "evtl.|Gewürzmischung für Salate",
+    "|Balsamico, Pfeffer, Chilipulver"
+  ],
+  "steps": [
+    "Spaghetti.|Nach Anleitung in Salzwasser bissfest kochen, abgießen und abkühlen lassen.",
+    "Gemüse.|Zucchini entkernen und in kleine Würfel schneiden. Knoblauch pressen, Zwiebel und getrocknete Tomaten klein würfeln. Alles zusammen im Öl der Tomaten andünsten.",
+    "Dressing.|Die tiefgekühlten Kräuter und das Salatgewürz zugeben und gut umrühren.",
+    "Mischen.|Das Dressing noch warm über die Spaghetti geben und zusammen mit dem Parmesan unterheben. Nach Belieben mit den Gewürzen und Balsamico abschmecken, bei Bedarf noch Olivenöl zugeben."
+  ],
+  "notes": [
+    "Passt sehr gut zu Gegrilltem. Am besten schmeckt der Salat gut durchgezogen. Tipp: frischen Parmesan nehmen oder die getrockneten Tomaten durch frische ersetzen, dann mehr Olivenöl verwenden."
+  ]
+}

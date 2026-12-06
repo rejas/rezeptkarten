@@ -1,0 +1,28 @@
+{
+  "title": "Apfelkuchen mit Biskuit",
+  "cat": "Kuchen & Torten",
+  "meta": [
+    [
+      "175 °C",
+      "Backofen"
+    ]
+  ],
+  "ing": [
+    "##Biskuitteig (von 3 oder 4 Eiern)",
+    "3–4|Eier",
+    "150–200 g|Zucker",
+    "150–200 g|Mehl",
+    "3 EL|Wasser",
+    "1 Msp.|Backpulver",
+    "1 Pck.|Vanillezucker",
+    "##Belag",
+    "etwas|Zucker und Butterflöckchen",
+    "100 g|Mandelblättchen (leicht angeröstet)",
+    "nach Bedarf|Äpfel"
+  ],
+  "steps": [
+    "Form vorbereiten.|Springform nur am Boden mit Backpapier auslegen. Zucker, Butterflöckchen und die leicht in der Pfanne gerösteten Mandelblättchen darauf verteilen.",
+    "Äpfel legen.|Äpfel schälen, vierteln oder in Spalten schneiden und mit der Rundung nach unten auf die Mandelblättchen legen.",
+    "Backen.|Biskuitteig darauf verteilen und bei 175 Grad im vorgeheizten Backofen backen."
+  ]
+}

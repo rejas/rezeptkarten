@@ -1,0 +1,23 @@
+{
+  "title": "Carrot Gnocchi",
+  "cat": "Hauptgericht",
+  "sub": "Original text in English",
+  "fname": "Carrot Gnocchi",
+  "ing": [
+    "3|big carrots",
+    "500 g|flour (have more just in case)",
+    "to taste|rosemary",
+    "to taste|sweet paprika",
+    "to taste|salt"
+  ],
+  "steps": [
+    "Cook the carrots.|Boil salted water and cut the peeled carrots into pieces so that they cook faster.",
+    "Mash.|Mash the soft carrots together with the spices of your choice into a paste and add salt.",
+    "Knead.|Knead the mash and flour together by hand into a dough. Since the carrots absorb a lot, you may need more flour than estimated. The dough is perfect when it no longer sticks to your hands.",
+    "Shape.|Divide the dough and roll each portion into sausages about 2 inches thick. Cut each roll into 1 cm slices. You can press them with a fork for the typical gnocchi look.",
+    "Cook.|Bring salted water to a boil and add the gnocchi in batches. When they float to the surface, strain them out and put them directly on a plate."
+  ],
+  "notes": [
+    "Tastes best with pesto. The recipe also works with beetroot for pink gnocchi."
+  ]
+}

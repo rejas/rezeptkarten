@@ -1,0 +1,37 @@
+{
+  "title": "Gemüse-Fisch-Lasagne",
+  "cat": "Hauptgericht",
+  "src": "Rezept von Otto Koch · ARD-Buffet",
+  "meta": [
+    [
+      "ca. 25 Min.",
+      "Backzeit"
+    ],
+    [
+      "220 → 190 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "50 g|getrocknete Tomaten",
+    "200 g|Tomaten",
+    "2|Schalotten, fein geschnitten",
+    "1|Knoblauchzehe, gepresst",
+    "1 EL|Tomatenmark",
+    "200 g|weißes festes Fischfilet (Zander, Heilbutt etc.)",
+    "1 EL|Butter",
+    "1 EL|Mehl",
+    "1/4 l|Milch",
+    "einige|Lasagne-Nudelplatten",
+    "80 g|Parmesan, frisch gerieben",
+    "1/2 Bund|Petersilie, fein gehackt",
+    "nach Bedarf|Salz, Pfeffer, Olivenöl"
+  ],
+  "steps": [
+    "Tomatensauce.|Getrocknete Tomaten fein hacken und in 100 ml Wasser eine Stunde einweichen. Die Tomaten häuten, entkernen und würfeln. Schalotten und Knoblauch in Olivenöl anschwitzen, Tomatenwürfel, Tomatenmark und die getrockneten Tomaten samt Einweichwasser zugeben, eventuell etwas Wasser ergänzen.",
+    "Fisch.|Den Fisch sehr fein schneiden, in die Sauce geben, kurz unter ständigem Rühren ziehen lassen und mit Salz und Pfeffer abschmecken.",
+    "Béchamel.|Butter und Mehl anschwitzen, mit dem Schneebesen die Milch unterrühren, würzen und einige Minuten kochen lassen.",
+    "Schichten.|Eine Auflaufform ausbuttern, etwas Béchamel angießen und mit Nudelplatten auslegen. Mit Tomaten-Fischsauce bestreichen, etwas Béchamel darübergießen, Käse und Petersilie darüberstreuen. So weiterschichten und mit einer Nudelplatte abschließen, mit Béchamel bestreichen und mit Käse bestreuen.",
+    "Backen.|Bei 220 Grad (Ober-/Unterhitze) backen. Sobald die Oberfläche Farbe bekommt, auf 190 Grad reduzieren. Insgesamt ca. 25 Minuten garen."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Pilzauflauf",
+  "cat": "Hauptgericht",
+  "src": "Rezept von Vincent Klink · ARD-Buffet",
+  "meta": [
+    [
+      "ca. 45 Min.",
+      "Backzeit"
+    ],
+    [
+      "180 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "600 g|gemischte Speisepilze",
+    "4 Scheiben|Kastenweißbrot",
+    "ca. 1/8 l|Milch",
+    "2|Schalotten, fein gewürfelt",
+    "1|Knoblauchzehe, gepresst",
+    "1/4 Bund|Petersilie, gehackt",
+    "3|Eier",
+    "100 g|gekochter Schinken, in Streifen",
+    "1 EL|Thymianblättchen",
+    "nach Bedarf|Salz, Pfeffer, Muskat, Olivenöl"
+  ],
+  "steps": [
+    "Vorbereiten.|Pilze putzen und je nach Größe halbieren oder vierteln. Die Brotscheiben mit der heißen Milch übergießen und ziehen lassen.",
+    "Masse.|Schalotten in Olivenöl anschwitzen, Knoblauch und Petersilie untermischen. Die Eier trennen, Eigelb verquirlen, mit dem eingeweichten Brot vermischen und 1 EL Olivenöl unterziehen.",
+    "Mischen.|Pilze, Schalotten und Schinken unter die Masse geben, mit Salz, Pfeffer, Muskat und Thymian würzen. Das Eiweiß mit einer Prise Salz zu Schnee schlagen und vorsichtig unterziehen.",
+    "Backen.|In eine gefettete Auflaufform füllen und bei 180 Grad (Ober-/Unterhitze) ca. 45 Minuten backen."
+  ]
+}

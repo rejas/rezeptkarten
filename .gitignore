@@ -1,5 +1,4 @@
-# Eigene Rezepte enthalten oft fremde Texte (Zeitschriften, Blogs) und gehören nicht in ein öffentliches Repo.
-daten/rezepte/
+# Die Rezepte (daten/rezepte/) liegen bewusst im Repo; es muss privat bleiben, sie enthalten teils fremde Texte (Zeitschriften, Blogs).
 daten/rezepte.json
 ausgabe/
 originals/
@@ -10,3 +9,4 @@ node_modules/
 .next/
 out/
 next-env.d.ts
+.idea/

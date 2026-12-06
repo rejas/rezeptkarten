@@ -1,0 +1,42 @@
+{
+  "title": "Eierlikörtorte",
+  "cat": "Kuchen & Torten",
+  "fname": "Eierlikörtorte",
+  "meta": [
+    [
+      "ca. 60 Min.",
+      "Backzeit"
+    ],
+    [
+      "180 °C",
+      "untere Schiene"
+    ],
+    [
+      "24 cm",
+      "Springform"
+    ]
+  ],
+  "ing": [
+    "##Teig",
+    "80 g|Butter oder Margarine",
+    "100 g|Zucker",
+    "5|Eigelb",
+    "200 g|gemahlene Mandeln",
+    "100 g|geraspelte Kuvertüre",
+    "1 TL|Backpulver",
+    "2 EL|Rum",
+    "3 EL|Eierlikör",
+    "5|Eiweiß",
+    "20 g|Zucker",
+    "##Sahne",
+    "1/4 l|Sahne + 1 Pck. Sahnesteif + 1 TL Zucker",
+    "1/8 l|Sahne + 1/2 Pck. Sahnesteif",
+    "4 EL|Eierlikör"
+  ],
+  "steps": [
+    "Teig rühren.|Butter, Zucker und Eigelb schaumig rühren. Mandeln, Kuvertüre, Backpulver, Rum und Eierlikör einrühren. Eiweiß und Zucker steifschlagen und unterziehen.",
+    "Backen.|Springform (24 cm) mit Backpapier auslegen. Im vorgeheizten Ofen bei 180 Grad auf der unteren Schiene ca. 60 Minuten backen.",
+    "Sahne.|1/4 l Sahne mit Sahnesteif und Zucker steifschlagen und auf den Boden streichen. 1/8 l Sahne schlagen und als Rand spritzen.",
+    "Eierlikör.|4 EL Eierlikör auf der Sahne verteilen."
+  ]
+}

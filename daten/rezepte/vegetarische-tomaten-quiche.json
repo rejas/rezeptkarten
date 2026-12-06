@@ -1,0 +1,51 @@
+{
+  "title": "Vegetarische Tomaten-Quiche",
+  "cat": "Hauptgericht",
+  "src": "Sally's Blog",
+  "meta": [
+    [
+      "15 Min.",
+      "Zubereitung"
+    ],
+    [
+      "50 Min.",
+      "Backzeit"
+    ],
+    [
+      "30 cm",
+      "Backform"
+    ],
+    [
+      "180 °C",
+      "Ober-/Unterhitze"
+    ]
+  ],
+  "ing": [
+    "##Teig",
+    "250 g|Mehl",
+    "125 g|kalte Butter",
+    "1 TL|Salz",
+    "1|Ei",
+    "evtl. 4 EL|kaltes Wasser",
+    "##Belag",
+    "3|Eier",
+    "2 EL|Mehl",
+    "150 g|Käse (mind. 45 % Fett i. Tr., z. B. Appenzeller)",
+    "250 g|Quark",
+    "400 ml|Milch",
+    "1/2 TL|Salz, Pfeffer",
+    "350 g|Cocktailtomaten",
+    "einige|Basilikumblätter",
+    "nach Bedarf|Chili, Thymian"
+  ],
+  "steps": [
+    "Mürbteig.|Mehl, Butter, Salz und Ei schnell zu einem Mürbteig verarbeiten, am besten mit Küchenmaschine oder Handrührgerät mit Knethaken. Wenn er zu trocken ist, noch etwas Wasser zufügen.",
+    "Vorbacken.|Eine Tarteform fetten, den Teig größer als die Form ausrollen, auflegen und andrücken. Bei 180 °C Ober-/Unterhitze 15 Min. vorbacken.",
+    "Belag.|Käse fein reiben oder mixen, Quark, Eier, Milch, Mehl und Gewürze dazugeben und verrühren, bis sich alles verbunden hat.",
+    "Fertigbacken.|Tomaten auf dem Boden verteilen, Basilikum in Streifen schneiden und dazugeben, die Käsecreme darüber verteilen und die Quiche in 35 Minuten fertig backen.",
+    "Servieren.|Nach 20 Min. Abkühlzeit aus der Form lösen. Warm oder kalt servieren."
+  ],
+  "notes": [
+    "Je nach Größe der Backform kann die Backzeit variieren."
+  ]
+}

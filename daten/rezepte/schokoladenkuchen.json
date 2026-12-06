@@ -1,0 +1,31 @@
+{
+  "title": "Schokoladenkuchen",
+  "cat": "Kuchen & Torten",
+  "meta": [
+    [
+      "ca. 90 Min.",
+      "Backzeit"
+    ],
+    [
+      "160 °C",
+      "Ofen nicht vorheizen"
+    ]
+  ],
+  "ing": [
+    "250 g|Margarine",
+    "250 g|Zucker",
+    "200 g|gemahlene Nüsse",
+    "6|Eier",
+    "180 g|Mehl",
+    "1 Päck.|Backpulver",
+    "1 Päck.|Vanille-Zucker",
+    "200 g|Blockschokolade oder andere Schokolade",
+    "6 EL|Milch"
+  ],
+  "steps": [
+    "Schokomilch.|Milch erhitzen und die Schokolade darin auflösen.",
+    "Teig.|Margarine, Zucker, Eier und Vanille-Zucker schaumig rühren. Mehl, Backpulver, Nüsse und Schokoladenmilch unterheben.",
+    "Backen.|In eine gefettete Napfkuchenform füllen. Backofen nicht vorheizen! Bei 160 Grad ca. 90 Minuten backen.",
+    "Glasur.|Evtl. mit Schokoladenglasur bestreichen."
+  ]
+}

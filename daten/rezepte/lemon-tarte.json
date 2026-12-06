@@ -1,0 +1,43 @@
+{
+  "title": "Lemon Tarte",
+  "cat": "Kuchen & Torten",
+  "sub": "Vegan · Original text in English",
+  "src": "From a cookbook, p. 64",
+  "meta": [
+    [
+      "175 °C",
+      "Oven"
+    ],
+    [
+      "10 + 3 Min.",
+      "Blind baking"
+    ],
+    [
+      "40 Min.",
+      "Baking"
+    ]
+  ],
+  "ing": [
+    "##Shortcrust pastry (1 : ½ : ⅕ rule)",
+    "|flour",
+    "|vegan butter",
+    "|sugar",
+    "1 pinch|salt",
+    "##Lemon curd",
+    "4|lemons",
+    "1 pinch|turmeric",
+    "200 ml|vegan cream",
+    "3 tbsp|cornstarch",
+    "150 g|fine sugar"
+  ],
+  "steps": [
+    "Dough.|Preheat oven to 175 degrees. Mix flour, salt and sugar and add the cold butter in flakes. Work into a crumbly dough in a food processor or by hand, form a ball and chill for about 10 minutes.",
+    "Line the tin.|Roll out the dough on a floured surface or plastic wrap, fold in the ends, put it in the tart pan and press it firmly into the grooves.",
+    "Blind bake.|Poke the bottom a few times with a fork and cover with a layer of rice or dry legumes. Bake for 10 minutes, remove the paper and bake for another 3 minutes.",
+    "Lemon curd.|Grate the zest of the lemons and squeeze them. Stir the cornstarch and turmeric into the juice, then add sugar and cream and stir into a creamy mixture.",
+    "Fill and bake.|Fill the tart to the brim with the cream and bake for 40 minutes."
+  ],
+  "notes": [
+    "Bake shortcrust cakes in a tart pan, the grooves make a nicer, sturdier edge. Hack: stir the curd ingredients in a saucepan over medium heat to a custard and serve as a stand-alone dessert."
+  ]
+}

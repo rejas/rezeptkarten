@@ -1,0 +1,33 @@
+{
+  "title": "Hirschgulasch",
+  "cat": "Hauptgericht",
+  "meta": [
+    [
+      "ca. 60 Min.",
+      "Gesamtgarzeit"
+    ]
+  ],
+  "ing": [
+    "500 g|Hirschgulasch",
+    "1|Zwiebel, geschnitten",
+    "1 TL|Paprikapulver",
+    "1/8 l|Rotwein",
+    "|Salz, Pfeffer aus der Mühle",
+    "|Tomatenmark",
+    "2|Wacholderbeeren",
+    "1/4 l|Fleischbrühe oder Flüssigkeit",
+    "1 EL|Mehl",
+    "|Sauerrahm",
+    "1 EL|Johannisbeergelee",
+    "einige|Waldpilze"
+  ],
+  "steps": [
+    "Anbraten.|Das Fleisch in Öl anbraten und herausnehmen. (Soll das Wildaroma abgeschwächt werden, das Fleisch vorher über Nacht in Buttermilch legen.)",
+    "Ansetzen.|Die Zwiebel im Bratenfett dünsten, Paprikapulver zugeben, aufschäumen lassen, mit Rotwein ablöschen. Fleisch zugeben und schmoren, bis alle Flüssigkeit eingekocht ist.",
+    "Schmoren.|Mit Salz und Pfeffer würzen, Tomatenmark und Wacholderbeeren zufügen, mit Fleischbrühe aufgießen. Gesamtgarzeit ca. 60 Minuten.",
+    "Binden.|Mehl mit Sauerrahm anrühren, der Brühe zufügen und die Soße damit binden. Johannisbeergelee und Waldpilze zugeben und kurz aufkochen lassen."
+  ],
+  "notes": [
+    "Beilagen: Kartoffeln, Klöße oder Nudeln."
+  ]
+}
