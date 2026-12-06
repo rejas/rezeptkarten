@@ -104,6 +104,7 @@ const KARTE_BLATT = `
 .hd{display:flex;height:236px;background:#5A3A22;color:#FBF6EE;flex:none}
 .hl{flex:1;padding:34px 24px 28px 48px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
 .eb{font-size:13px;font-weight:700;letter-spacing:2px;color:#F2B880;text-transform:uppercase}
+.tag{margin-left:10px;padding:2px 9px;border:1px solid #F2B880;border-radius:999px;font-size:11px;letter-spacing:1px;white-space:nowrap}
 h1{margin:0;font-family:'Bitter','DejaVu Serif',serif;font-weight:800;line-height:1.08;text-wrap:balance}
 .sub{margin:12px 0 0;font-size:16px;line-height:1.4;color:#F3E6D5}
 .hr{width:268px;background:#E9B77E;position:relative;flex:none}
@@ -194,7 +195,7 @@ function renderKarte(r) {
     const ts = n <= 20 ? 46 : n <= 30 ? 40 : n <= 44 ? 34 : 29;
     const ing = r.ing ?? [];
     const notes = (r.notes ?? []).map((x) => `<div class="note">${esc(x)}</div>`).join("");
-    let h = `<div class="page"><div class="hd"><div class="hl"><div class="eb">${esc(r.cat ?? "Rezept")}</div><div>`;
+    let h = `<div class="page"><div class="hd"><div class="hl"><div class="eb">${esc(r.cat ?? "Rezept")}${(r.tags ?? []).map((x) => `<span class="tag">${esc(x)}</span>`).join("")}</div><div>`;
     h += `<h1 style="font-size:${ts}px">${esc(t)}</h1>${r.sub ? `<p class="sub">${esc(r.sub)}</p>` : ""}</div></div>`;
     h += `<div class="hr">${r.bild ? `<img src="${esc(r.bild)}" alt="">` : blob(t)}</div></div>`;
     if (r.meta?.length) {
